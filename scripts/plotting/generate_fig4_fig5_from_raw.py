@@ -15,7 +15,8 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 HERE = Path(__file__).resolve().parent
-RAW = HERE / "server_raw"
+REPO_ROOT = HERE.parents[1]
+RAW = REPO_ROOT / "source_data" / "summaries"
 sys.path.insert(0, str(HERE))
 import generate_nmi_figures_final as G  # styles, palette, save_fig, panel_label
 

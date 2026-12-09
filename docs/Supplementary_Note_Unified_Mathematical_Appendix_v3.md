@@ -282,7 +282,7 @@ $$
 D_* = c H_* + \sqrt{R^2 / p} \sum_{j=1}^p z_j + \sqrt{1 - c^2 - R^2}\,e, \tag{25}
 $$
 
-every single coordinate has squared correlation $R^2 / p$ (vanishing as $p \to \infty$), yet the subspace bound remains $B_S = |c|\sqrt{R^2}/(1 - c^2)$ independent of $p$ (e.g., for $p = 256, c = 0.4, R^2 = 0.45$, mean per-coordinate $r^2 = 0.00176$ while $B_S = 0.3194$).
+every single coordinate has squared correlation $R^2 / p$ (vanishing as $p \to \infty$), yet the subspace bound remains $B_S = (\sqrt{n}/\|h\|)\,|c|\sqrt{R^2}/(1 - c^2)$ independent of $p$; under unit-RMS disease coding ($\|h\| = \sqrt{n}$), this simplifies to $B_S = |c|\sqrt{R^2}/(1 - c^2)$ (e.g., for $p = 256, c = 0.4, R^2 = 0.45$, mean per-coordinate $r^2 = 0.00176$ while $B_S = 0.3194$), while empirical donor tables retain 0/1 disease units.
 
 **Corollary 6.1 (Exact supremum on the regularized readout ellipsoid).** With $u = r / \|r\|_2$, $A = X_s^\top X_s + p \alpha I$, and ellipsoid $\mathcal{E}_\alpha = \{y = X_s w : \|X_s w\|^2 + p \alpha \|w\|^2 \le n\}$,
 
@@ -425,7 +425,7 @@ $$
 W_2 h_i' + b_2' = W_2 h_i + b_2 \tag{35}
 $$
 
-exactly at every sample in full precision, and eliminates the static weight-error drift $E \mathbb{E} h'$ on the calibration distribution whenever $b_2'$ is retained in high precision.
+exactly at every sample in full precision, and eliminates the static weight-error drift $E \mathbb{E}_{\rm cal} h'$ on the calibration distribution whenever $\mu = \mathbb{E}_{\rm cal} h$ (or $E(\mathbb{E}_{\rm cal} h - \mu) = 0$) and $b_2'$ is retained in high precision.
 
 ### 15. Training Trajectories, Cross-Architecture Endpoints, and Deterministic Verification
 

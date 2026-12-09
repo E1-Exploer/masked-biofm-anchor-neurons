@@ -1,0 +1,2140 @@
+{
+  "part_a": {
+    "cell_type_cols": [
+      "ann_level_1",
+      "ann_level_2",
+      "ann_level_3",
+      "ann_finest_level",
+      "cell_type"
+    ],
+    "cell_type_profiles": {
+      "ann_level_1": {
+        "L16_2969": [
+          {
+            "cell_type": "Epithelial",
+            "n_cells": 14152,
+            "mean_z": 0.18184228241443634,
+            "std_z": 1.2530126571655273
+          },
+          {
+            "cell_type": "Endothelial",
+            "n_cells": 1454,
+            "mean_z": 0.016302045434713364,
+            "std_z": 1.0547784566879272
+          },
+          {
+            "cell_type": "Stroma",
+            "n_cells": 1332,
+            "mean_z": -0.06682303547859192,
+            "std_z": 0.8334627151489258
+          },
+          {
+            "cell_type": "Immune",
+            "n_cells": 18711,
+            "mean_z": -0.1340455263853073,
+            "std_z": 0.733842134475708
+          }
+        ],
+        "L17_2415": [
+          {
+            "cell_type": "Endothelial",
+            "n_cells": 1454,
+            "mean_z": 0.7117639780044556,
+            "std_z": 0.8003551363945007
+          },
+          {
+            "cell_type": "Stroma",
+            "n_cells": 1332,
+            "mean_z": 0.5071672201156616,
+            "std_z": 0.8944703936576843
+          },
+          {
+            "cell_type": "Immune",
+            "n_cells": 18711,
+            "mean_z": 0.011151155456900597,
+            "std_z": 1.0496807098388672
+          },
+          {
+            "cell_type": "Epithelial",
+            "n_cells": 14152,
+            "mean_z": -0.1356057971715927,
+            "std_z": 0.9090099334716797
+          }
+        ],
+        "L17_1785": [
+          {
+            "cell_type": "Endothelial",
+            "n_cells": 1454,
+            "mean_z": 0.43858805298805237,
+            "std_z": 0.7746634483337402
+          },
+          {
+            "cell_type": "Stroma",
+            "n_cells": 1332,
+            "mean_z": 0.40384507179260254,
+            "std_z": 0.8131691813468933
+          },
+          {
+            "cell_type": "Immune",
+            "n_cells": 18711,
+            "mean_z": 0.1685149073600769,
+            "std_z": 0.9922999739646912
+          },
+          {
+            "cell_type": "Epithelial",
+            "n_cells": 14152,
+            "mean_z": -0.30587151646614075,
+            "std_z": 0.9628271460533142
+          }
+        ],
+        "L17_1326": [
+          {
+            "cell_type": "Immune",
+            "n_cells": 18711,
+            "mean_z": 0.1193758174777031,
+            "std_z": 1.318299412727356
+          },
+          {
+            "cell_type": "Stroma",
+            "n_cells": 1332,
+            "mean_z": -0.09186719357967377,
+            "std_z": 0.5637019872665405
+          },
+          {
+            "cell_type": "Endothelial",
+            "n_cells": 1454,
+            "mean_z": -0.12438316643238068,
+            "std_z": 0.5303689241409302
+          },
+          {
+            "cell_type": "Epithelial",
+            "n_cells": 14152,
+            "mean_z": -0.13640618324279785,
+            "std_z": 0.35013332962989807
+          }
+        ]
+      },
+      "ann_level_2": {
+        "L16_2969": [
+          {
+            "cell_type": "Lymphatic EC",
+            "n_cells": 170,
+            "mean_z": 0.36362797021865845,
+            "std_z": 1.4208940267562866
+          },
+          {
+            "cell_type": "Airway epithelium",
+            "n_cells": 11410,
+            "mean_z": 0.2166583091020584,
+            "std_z": 1.3023908138275146
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 477,
+            "mean_z": 0.21028488874435425,
+            "std_z": 1.298868179321289
+          },
+          {
+            "cell_type": "Smooth muscle",
+            "n_cells": 233,
+            "mean_z": 0.09545771032571793,
+            "std_z": 0.9797933101654053
+          },
+          {
+            "cell_type": "Alveolar epithelium",
+            "n_cells": 2053,
+            "mean_z": 0.07487378269433975,
+            "std_z": 1.0316123962402344
+          },
+          {
+            "cell_type": "Blood vessels",
+            "n_cells": 1280,
+            "mean_z": -0.02869144082069397,
+            "std_z": 0.9885324239730835
+          },
+          {
+            "cell_type": "Myeloid",
+            "n_cells": 13162,
+            "mean_z": -0.07983623445034027,
+            "std_z": 0.8176062703132629
+          },
+          {
+            "cell_type": "Fibroblast lineage",
+            "n_cells": 998,
+            "mean_z": -0.13973012566566467,
+            "std_z": 0.7110925912857056
+          },
+          {
+            "cell_type": "Lymphoid",
+            "n_cells": 5455,
+            "mean_z": -0.26850372552871704,
+            "std_z": 0.43128153681755066
+          },
+          {
+            "cell_type": "Submucosal Gland",
+            "n_cells": 402,
+            "mean_z": -0.305552214384079,
+            "std_z": 0.2623288631439209
+          }
+        ],
+        "L17_2415": [
+          {
+            "cell_type": "Lymphatic EC",
+            "n_cells": 170,
+            "mean_z": 0.9011539220809937,
+            "std_z": 0.7109334468841553
+          },
+          {
+            "cell_type": "Blood vessels",
+            "n_cells": 1280,
+            "mean_z": 0.6880778074264526,
+            "std_z": 0.8062689900398254
+          },
+          {
+            "cell_type": "Lymphoid",
+            "n_cells": 5455,
+            "mean_z": 0.6318041682243347,
+            "std_z": 0.9143187999725342
+          },
+          {
+            "cell_type": "Fibroblast lineage",
+            "n_cells": 998,
+            "mean_z": 0.501857578754425,
+            "std_z": 0.9105923175811768
+          },
+          {
+            "cell_type": "Smooth muscle",
+            "n_cells": 233,
+            "mean_z": 0.4668509364128113,
+            "std_z": 0.7870098352432251
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 477,
+            "mean_z": 0.28374937176704407,
+            "std_z": 0.8941716551780701
+          },
+          {
+            "cell_type": "Airway epithelium",
+            "n_cells": 11410,
+            "mean_z": -0.11601361632347107,
+            "std_z": 0.9343823790550232
+          },
+          {
+            "cell_type": "Alveolar epithelium",
+            "n_cells": 2053,
+            "mean_z": -0.24315446615219116,
+            "std_z": 0.7876987457275391
+          },
+          {
+            "cell_type": "Myeloid",
+            "n_cells": 13162,
+            "mean_z": -0.24828656017780304,
+            "std_z": 0.993098258972168
+          },
+          {
+            "cell_type": "Submucosal Gland",
+            "n_cells": 402,
+            "mean_z": -0.34948185086250305,
+            "std_z": 0.6926878094673157
+          }
+        ],
+        "L17_1785": [
+          {
+            "cell_type": "Blood vessels",
+            "n_cells": 1280,
+            "mean_z": 0.49065476655960083,
+            "std_z": 0.7520841956138611
+          },
+          {
+            "cell_type": "Fibroblast lineage",
+            "n_cells": 998,
+            "mean_z": 0.43688297271728516,
+            "std_z": 0.8269350528717041
+          },
+          {
+            "cell_type": "Myeloid",
+            "n_cells": 13162,
+            "mean_z": 0.23660889267921448,
+            "std_z": 0.9517529010772705
+          },
+          {
+            "cell_type": "Smooth muscle",
+            "n_cells": 233,
+            "mean_z": 0.21997728943824768,
+            "std_z": 0.7543264031410217
+          },
+          {
+            "cell_type": "Lymphatic EC",
+            "n_cells": 170,
+            "mean_z": 0.03857751563191414,
+            "std_z": 0.8249990940093994
+          },
+          {
+            "cell_type": "Lymphoid",
+            "n_cells": 5455,
+            "mean_z": 0.0059871068224310875,
+            "std_z": 1.063033103942871
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 477,
+            "mean_z": -0.1909245401620865,
+            "std_z": 1.0215567350387573
+          },
+          {
+            "cell_type": "Alveolar epithelium",
+            "n_cells": 2053,
+            "mean_z": -0.2854244112968445,
+            "std_z": 1.0169728994369507
+          },
+          {
+            "cell_type": "Submucosal Gland",
+            "n_cells": 402,
+            "mean_z": -0.2879064083099365,
+            "std_z": 0.8725101947784424
+          },
+          {
+            "cell_type": "Airway epithelium",
+            "n_cells": 11410,
+            "mean_z": -0.3049646019935608,
+            "std_z": 0.9570021033287048
+          }
+        ],
+        "L17_1326": [
+          {
+            "cell_type": "Myeloid",
+            "n_cells": 13162,
+            "mean_z": 0.24046100676059723,
+            "std_z": 1.554909110069275
+          },
+          {
+            "cell_type": "Smooth muscle",
+            "n_cells": 233,
+            "mean_z": -0.014113438315689564,
+            "std_z": 0.7444590330123901
+          },
+          {
+            "cell_type": "Alveolar epithelium",
+            "n_cells": 2053,
+            "mean_z": -0.043526723980903625,
+            "std_z": 0.6771285533905029
+          },
+          {
+            "cell_type": "Fibroblast lineage",
+            "n_cells": 998,
+            "mean_z": -0.10720021277666092,
+            "std_z": 0.5337743163108826
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 477,
+            "mean_z": -0.11785750836133957,
+            "std_z": 0.34942349791526794
+          },
+          {
+            "cell_type": "Lymphatic EC",
+            "n_cells": 170,
+            "mean_z": -0.1240682452917099,
+            "std_z": 0.4977882206439972
+          },
+          {
+            "cell_type": "Blood vessels",
+            "n_cells": 1280,
+            "mean_z": -0.12428034842014313,
+            "std_z": 0.5353620052337646
+          },
+          {
+            "cell_type": "Airway epithelium",
+            "n_cells": 11410,
+            "mean_z": -0.152805894613266,
+            "std_z": 0.25158005952835083
+          },
+          {
+            "cell_type": "Lymphoid",
+            "n_cells": 5455,
+            "mean_z": -0.16778439283370972,
+            "std_z": 0.0908844992518425
+          },
+          {
+            "cell_type": "Submucosal Gland",
+            "n_cells": 402,
+            "mean_z": -0.17066964507102966,
+            "std_z": 1.4901161193847656e-08
+          }
+        ]
+      },
+      "ann_level_3": {
+        "L16_2969": [
+          {
+            "cell_type": "Multiciliated lineage",
+            "n_cells": 2831,
+            "mean_z": 1.1833317279815674,
+            "std_z": 1.975812554359436
+          },
+          {
+            "cell_type": "Lymphatic EC mature",
+            "n_cells": 131,
+            "mean_z": 0.23243804275989532,
+            "std_z": 1.299837350845337
+          },
+          {
+            "cell_type": "EC venous",
+            "n_cells": 449,
+            "mean_z": 0.21034209430217743,
+            "std_z": 1.358637809753418
+          },
+          {
+            "cell_type": "AT2",
+            "n_cells": 1733,
+            "mean_z": 0.07245177030563354,
+            "std_z": 1.0182249546051025
+          },
+          {
+            "cell_type": "AT1",
+            "n_cells": 284,
+            "mean_z": 0.06837694346904755,
+            "std_z": 1.0502978563308716
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 4049,
+            "mean_z": -0.01295565627515316,
+            "std_z": 0.9492801427841187
+          },
+          {
+            "cell_type": "Macrophages",
+            "n_cells": 7940,
+            "mean_z": -0.052615173161029816,
+            "std_z": 0.8605719208717346
+          },
+          {
+            "cell_type": "Secretory",
+            "n_cells": 3591,
+            "mean_z": -0.05315814167261124,
+            "std_z": 0.8371985554695129
+          },
+          {
+            "cell_type": "EC arterial",
+            "n_cells": 156,
+            "mean_z": -0.12566061317920685,
+            "std_z": 0.6927853226661682
+          },
+          {
+            "cell_type": "Fibroblasts",
+            "n_cells": 948,
+            "mean_z": -0.13991527259349823,
+            "std_z": 0.7020551562309265
+          },
+          {
+            "cell_type": "Basal",
+            "n_cells": 4001,
+            "mean_z": -0.14263765513896942,
+            "std_z": 0.6565681099891663
+          },
+          {
+            "cell_type": "Dendritic cells",
+            "n_cells": 781,
+            "mean_z": -0.15663868188858032,
+            "std_z": 0.6740191578865051
+          },
+          {
+            "cell_type": "Monocytes",
+            "n_cells": 2046,
+            "mean_z": -0.19873321056365967,
+            "std_z": 0.5697855949401855
+          },
+          {
+            "cell_type": "B cell lineage",
+            "n_cells": 1063,
+            "mean_z": -0.2015431672334671,
+            "std_z": 0.585013210773468
+          },
+          {
+            "cell_type": "EC capillary",
+            "n_cells": 530,
+            "mean_z": -0.24238932132720947,
+            "std_z": 0.5038758516311646
+          },
+          {
+            "cell_type": "Innate lymphoid cell NK",
+            "n_cells": 642,
+            "mean_z": -0.2530161440372467,
+            "std_z": 0.44689056277275085
+          },
+          {
+            "cell_type": "Mast cells",
+            "n_cells": 305,
+            "mean_z": -0.2832907736301422,
+            "std_z": 0.3285588026046753
+          },
+          {
+            "cell_type": "T cell lineage",
+            "n_cells": 3485,
+            "mean_z": -0.2925829291343689,
+            "std_z": 0.35013705492019653
+          },
+          {
+            "cell_type": "Submucosal Secretory",
+            "n_cells": 402,
+            "mean_z": -0.305552214384079,
+            "std_z": 0.2623288631439209
+          }
+        ],
+        "L17_2415": [
+          {
+            "cell_type": "Innate lymphoid cell NK",
+            "n_cells": 642,
+            "mean_z": 1.039150357246399,
+            "std_z": 0.7726172804832458
+          },
+          {
+            "cell_type": "EC arterial",
+            "n_cells": 156,
+            "mean_z": 0.8236168026924133,
+            "std_z": 0.7758491635322571
+          },
+          {
+            "cell_type": "Lymphatic EC mature",
+            "n_cells": 131,
+            "mean_z": 0.8094469904899597,
+            "std_z": 0.6946443915367126
+          },
+          {
+            "cell_type": "T cell lineage",
+            "n_cells": 3485,
+            "mean_z": 0.6980316042900085,
+            "std_z": 0.8916563391685486
+          },
+          {
+            "cell_type": "EC venous",
+            "n_cells": 449,
+            "mean_z": 0.6765259504318237,
+            "std_z": 0.8946558237075806
+          },
+          {
+            "cell_type": "EC capillary",
+            "n_cells": 530,
+            "mean_z": 0.6454496383666992,
+            "std_z": 0.7188938856124878
+          },
+          {
+            "cell_type": "Fibroblasts",
+            "n_cells": 948,
+            "mean_z": 0.4989457130432129,
+            "std_z": 0.903462290763855
+          },
+          {
+            "cell_type": "AT1",
+            "n_cells": 284,
+            "mean_z": 0.44482100009918213,
+            "std_z": 0.5961335897445679
+          },
+          {
+            "cell_type": "Mast cells",
+            "n_cells": 305,
+            "mean_z": 0.38692155480384827,
+            "std_z": 0.7530050277709961
+          },
+          {
+            "cell_type": "Secretory",
+            "n_cells": 3591,
+            "mean_z": 0.2727203667163849,
+            "std_z": 0.855982780456543
+          },
+          {
+            "cell_type": "B cell lineage",
+            "n_cells": 1063,
+            "mean_z": 0.19290956854820251,
+            "std_z": 0.8868131637573242
+          },
+          {
+            "cell_type": "Monocytes",
+            "n_cells": 2046,
+            "mean_z": 0.1469200700521469,
+            "std_z": 0.8042924404144287
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 4049,
+            "mean_z": 0.138004332780838,
+            "std_z": 0.9243032336235046
+          },
+          {
+            "cell_type": "Basal",
+            "n_cells": 4001,
+            "mean_z": -0.2645303010940552,
+            "std_z": 0.9087569713592529
+          },
+          {
+            "cell_type": "Dendritic cells",
+            "n_cells": 781,
+            "mean_z": -0.2853088676929474,
+            "std_z": 0.9339728951454163
+          },
+          {
+            "cell_type": "Submucosal Secretory",
+            "n_cells": 402,
+            "mean_z": -0.34948185086250305,
+            "std_z": 0.6926878094673157
+          },
+          {
+            "cell_type": "AT2",
+            "n_cells": 1733,
+            "mean_z": -0.3616241216659546,
+            "std_z": 0.755901038646698
+          },
+          {
+            "cell_type": "Macrophages",
+            "n_cells": 7940,
+            "mean_z": -0.4287088215351105,
+            "std_z": 1.0217655897140503
+          },
+          {
+            "cell_type": "Multiciliated lineage",
+            "n_cells": 2831,
+            "mean_z": -0.500968873500824,
+            "std_z": 0.8632516860961914
+          }
+        ],
+        "L17_1785": [
+          {
+            "cell_type": "Dendritic cells",
+            "n_cells": 781,
+            "mean_z": 0.5717027187347412,
+            "std_z": 1.0655343532562256
+          },
+          {
+            "cell_type": "EC capillary",
+            "n_cells": 530,
+            "mean_z": 0.5298062562942505,
+            "std_z": 0.5900821089744568
+          },
+          {
+            "cell_type": "EC arterial",
+            "n_cells": 156,
+            "mean_z": 0.4928564429283142,
+            "std_z": 0.661529541015625
+          },
+          {
+            "cell_type": "EC venous",
+            "n_cells": 449,
+            "mean_z": 0.46904465556144714,
+            "std_z": 0.884325385093689
+          },
+          {
+            "cell_type": "Fibroblasts",
+            "n_cells": 948,
+            "mean_z": 0.44337889552116394,
+            "std_z": 0.8268122673034668
+          },
+          {
+            "cell_type": "Macrophages",
+            "n_cells": 7940,
+            "mean_z": 0.27996841073036194,
+            "std_z": 0.9665510058403015
+          },
+          {
+            "cell_type": "B cell lineage",
+            "n_cells": 1063,
+            "mean_z": 0.15209703147411346,
+            "std_z": 1.1645290851593018
+          },
+          {
+            "cell_type": "Mast cells",
+            "n_cells": 305,
+            "mean_z": 0.06437797844409943,
+            "std_z": 0.8640740513801575
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 4049,
+            "mean_z": 0.033165886998176575,
+            "std_z": 0.9284191131591797
+          },
+          {
+            "cell_type": "Lymphatic EC mature",
+            "n_cells": 131,
+            "mean_z": 0.030532971024513245,
+            "std_z": 0.861518383026123
+          },
+          {
+            "cell_type": "Basal",
+            "n_cells": 4001,
+            "mean_z": 0.019975852221250534,
+            "std_z": 0.957617998123169
+          },
+          {
+            "cell_type": "Monocytes",
+            "n_cells": 2046,
+            "mean_z": 0.018892837688326836,
+            "std_z": 0.9026688933372498
+          },
+          {
+            "cell_type": "Innate lymphoid cell NK",
+            "n_cells": 642,
+            "mean_z": 0.014578097499907017,
+            "std_z": 0.9630923867225647
+          },
+          {
+            "cell_type": "T cell lineage",
+            "n_cells": 3485,
+            "mean_z": -0.02170480042695999,
+            "std_z": 1.049775242805481
+          },
+          {
+            "cell_type": "AT2",
+            "n_cells": 1733,
+            "mean_z": -0.24775053560733795,
+            "std_z": 1.0561145544052124
+          },
+          {
+            "cell_type": "Submucosal Secretory",
+            "n_cells": 402,
+            "mean_z": -0.2879064083099365,
+            "std_z": 0.8725101947784424
+          },
+          {
+            "cell_type": "Secretory",
+            "n_cells": 3591,
+            "mean_z": -0.4017362892627716,
+            "std_z": 0.9326131343841553
+          },
+          {
+            "cell_type": "AT1",
+            "n_cells": 284,
+            "mean_z": -0.4847699999809265,
+            "std_z": 0.7028011679649353
+          },
+          {
+            "cell_type": "Multiciliated lineage",
+            "n_cells": 2831,
+            "mean_z": -0.6844192743301392,
+            "std_z": 0.8178014159202576
+          }
+        ],
+        "L17_1326": [
+          {
+            "cell_type": "Macrophages",
+            "n_cells": 7940,
+            "mean_z": 0.42930081486701965,
+            "std_z": 1.8691833019256592
+          },
+          {
+            "cell_type": "AT1",
+            "n_cells": 284,
+            "mean_z": -0.0335342213511467,
+            "std_z": 0.7582097053527832
+          },
+          {
+            "cell_type": "AT2",
+            "n_cells": 1733,
+            "mean_z": -0.046102993190288544,
+            "std_z": 0.6651578545570374
+          },
+          {
+            "cell_type": "Unknown",
+            "n_cells": 4049,
+            "mean_z": -0.05180143937468529,
+            "std_z": 0.8013101816177368
+          },
+          {
+            "cell_type": "Dendritic cells",
+            "n_cells": 781,
+            "mean_z": -0.05224943906068802,
+            "std_z": 0.7030788064002991
+          },
+          {
+            "cell_type": "EC venous",
+            "n_cells": 449,
+            "mean_z": -0.060731735080480576,
+            "std_z": 0.8412107825279236
+          },
+          {
+            "cell_type": "Fibroblasts",
+            "n_cells": 948,
+            "mean_z": -0.10690315812826157,
+            "std_z": 0.543437659740448
+          },
+          {
+            "cell_type": "Lymphatic EC mature",
+            "n_cells": 131,
+            "mean_z": -0.11019454151391983,
+            "std_z": 0.5663256049156189
+          },
+          {
+            "cell_type": "Monocytes",
+            "n_cells": 2046,
+            "mean_z": -0.11019791662693024,
+            "std_z": 0.5040038824081421
+          },
+          {
+            "cell_type": "Multiciliated lineage",
+            "n_cells": 2831,
+            "mean_z": -0.14881153404712677,
+            "std_z": 0.26928281784057617
+          },
+          {
+            "cell_type": "Secretory",
+            "n_cells": 3591,
+            "mean_z": -0.15123410522937775,
+            "std_z": 0.2778114676475525
+          },
+          {
+            "cell_type": "Basal",
+            "n_cells": 4001,
+            "mean_z": -0.15393511950969696,
+            "std_z": 0.236061230301857
+          },
+          {
+            "cell_type": "Mast cells",
+            "n_cells": 305,
+            "mean_z": -0.15653371810913086,
+            "std_z": 0.16820281744003296
+          },
+          {
+            "cell_type": "B cell lineage",
+            "n_cells": 1063,
+            "mean_z": -0.15945246815681458,
+            "std_z": 0.18536880612373352
+          },
+          {
+            "cell_type": "EC capillary",
+            "n_cells": 530,
+            "mean_z": -0.16075804829597473,
+            "std_z": 0.2115732580423355
+          },
+          {
+            "cell_type": "T cell lineage",
+            "n_cells": 3485,
+            "mean_z": -0.16957485675811768,
+            "std_z": 0.04921002313494682
+          },
+          {
+            "cell_type": "Submucosal Secretory",
+            "n_cells": 402,
+            "mean_z": -0.17066964507102966,
+            "std_z": 1.4901161193847656e-08
+          },
+          {
+            "cell_type": "Innate lymphoid cell NK",
+            "n_cells": 642,
+            "mean_z": -0.17066965997219086,
+            "std_z": 0.0
+          },
+          {
+            "cell_type": "EC arterial",
+            "n_cells": 156,
+            "mean_z": -0.17066965997219086,
+            "std_z": 0.0
+          }
+        ]
+      }
+    },
+    "within_celltype_ipf": {
+      "ann_level_1": {},
+      "ann_level_2": {}
+    }
+  },
+  "part_b": {
+    "hallmark_50_cell_and_donor": {
+      "L16_2969": [
+        {
+          "pathway": "Allograft Rejection",
+          "r_cell": -0.19081822037696838,
+          "r_donor_study_adj": -0.09123218627754288
+        },
+        {
+          "pathway": "Notch Signaling",
+          "r_cell": 0.16237957775592804,
+          "r_donor_study_adj": 0.35383471177875636
+        },
+        {
+          "pathway": "Bile Acid Metabolism",
+          "r_cell": 0.162141352891922,
+          "r_donor_study_adj": 0.31081642454800135
+        },
+        {
+          "pathway": "Spermatogenesis",
+          "r_cell": 0.1565619558095932,
+          "r_donor_study_adj": 0.06908288031550586
+        },
+        {
+          "pathway": "Unfolded Protein Response",
+          "r_cell": -0.15243928134441376,
+          "r_donor_study_adj": -0.1339479252141833
+        },
+        {
+          "pathway": "PI3K/AKT/mTOR  Signaling",
+          "r_cell": -0.14321047067642212,
+          "r_donor_study_adj": -0.05500136079450352
+        },
+        {
+          "pathway": "UV Response Dn",
+          "r_cell": 0.1327732801437378,
+          "r_donor_study_adj": 0.16188963382915206
+        },
+        {
+          "pathway": "Myc Targets V1",
+          "r_cell": -0.12239032983779907,
+          "r_donor_study_adj": -0.09538316065078381
+        },
+        {
+          "pathway": "Mitotic Spindle",
+          "r_cell": 0.12064461410045624,
+          "r_donor_study_adj": 0.029319595735988073
+        },
+        {
+          "pathway": "Interferon Alpha Response",
+          "r_cell": -0.11913787573575974,
+          "r_donor_study_adj": 0.008095117734210896
+        },
+        {
+          "pathway": "Interferon Gamma Response",
+          "r_cell": -0.11871052533388138,
+          "r_donor_study_adj": -0.04692374409735127
+        },
+        {
+          "pathway": "Estrogen Response Early",
+          "r_cell": 0.10383487492799759,
+          "r_donor_study_adj": 0.1463145083597923
+        },
+        {
+          "pathway": "p53 Pathway",
+          "r_cell": -0.10226117074489594,
+          "r_donor_study_adj": 0.058816107009375014
+        },
+        {
+          "pathway": "Oxidative Phosphorylation",
+          "r_cell": -0.09607849270105362,
+          "r_donor_study_adj": 0.03301607336802609
+        },
+        {
+          "pathway": "Complement",
+          "r_cell": -0.09598468989133835,
+          "r_donor_study_adj": -0.059420811746760935
+        },
+        {
+          "pathway": "Protein Secretion",
+          "r_cell": -0.09534130245447159,
+          "r_donor_study_adj": -0.04901510071453658
+        },
+        {
+          "pathway": "mTORC1 Signaling",
+          "r_cell": -0.0952233374118805,
+          "r_donor_study_adj": 0.017395748799121653
+        },
+        {
+          "pathway": "Myc Targets V2",
+          "r_cell": -0.09107175469398499,
+          "r_donor_study_adj": -0.14218346038896618
+        },
+        {
+          "pathway": "KRAS Signaling Up",
+          "r_cell": -0.08538156747817993,
+          "r_donor_study_adj": -0.00606155621677647
+        },
+        {
+          "pathway": "UV Response Up",
+          "r_cell": -0.0803716629743576,
+          "r_donor_study_adj": -0.060444714481533754
+        },
+        {
+          "pathway": "Adipogenesis",
+          "r_cell": -0.0794883593916893,
+          "r_donor_study_adj": 0.006531432759831772
+        },
+        {
+          "pathway": "Apoptosis",
+          "r_cell": -0.07004496455192566,
+          "r_donor_study_adj": 0.05435075688973717
+        },
+        {
+          "pathway": "DNA Repair",
+          "r_cell": -0.06939812004566193,
+          "r_donor_study_adj": -0.02106930288543093
+        },
+        {
+          "pathway": "TNF-alpha Signaling via NF-kB",
+          "r_cell": -0.06876309961080551,
+          "r_donor_study_adj": -0.03959006383998027
+        },
+        {
+          "pathway": "Wnt-beta Catenin Signaling",
+          "r_cell": 0.0674765557050705,
+          "r_donor_study_adj": 0.06508340668001462
+        },
+        {
+          "pathway": "Pperoxisome",
+          "r_cell": 0.06308099627494812,
+          "r_donor_study_adj": 0.20532428861114133
+        },
+        {
+          "pathway": "Apical Surface",
+          "r_cell": 0.06221023201942444,
+          "r_donor_study_adj": 0.1596221602303391
+        },
+        {
+          "pathway": "Hypoxia",
+          "r_cell": -0.061758853495121,
+          "r_donor_study_adj": 0.047997364136855084
+        },
+        {
+          "pathway": "Coagulation",
+          "r_cell": -0.056760337203741074,
+          "r_donor_study_adj": 0.04465710061278129
+        },
+        {
+          "pathway": "Apical Junction",
+          "r_cell": -0.05601472035050392,
+          "r_donor_study_adj": -0.007533814098010268
+        },
+        {
+          "pathway": "Inflammatory Response",
+          "r_cell": -0.05584022402763367,
+          "r_donor_study_adj": -0.07525985685983229
+        },
+        {
+          "pathway": "Angiogenesis",
+          "r_cell": -0.05079872906208038,
+          "r_donor_study_adj": -0.046516786928899545
+        },
+        {
+          "pathway": "KRAS Signaling Dn",
+          "r_cell": 0.04550428315997124,
+          "r_donor_study_adj": 0.13116040781935034
+        },
+        {
+          "pathway": "Pancreas Beta Cells",
+          "r_cell": -0.04118308797478676,
+          "r_donor_study_adj": 0.010546836461571866
+        },
+        {
+          "pathway": "Estrogen Response Late",
+          "r_cell": 0.03845600783824921,
+          "r_donor_study_adj": 0.09959918923076995
+        },
+        {
+          "pathway": "Epithelial Mesenchymal Transition",
+          "r_cell": -0.037482090294361115,
+          "r_donor_study_adj": -0.016939017561063897
+        },
+        {
+          "pathway": "E2F Targets",
+          "r_cell": -0.03612001985311508,
+          "r_donor_study_adj": -0.20169124249705617
+        },
+        {
+          "pathway": "heme Metabolism",
+          "r_cell": -0.03459048271179199,
+          "r_donor_study_adj": -0.1252562750482218
+        },
+        {
+          "pathway": "Hedgehog Signaling",
+          "r_cell": 0.034258078783750534,
+          "r_donor_study_adj": -0.04613914253820474
+        },
+        {
+          "pathway": "Fatty Acid Metabolism",
+          "r_cell": -0.032291751354932785,
+          "r_donor_study_adj": 0.06520724760050263
+        },
+        {
+          "pathway": "Glycolysis",
+          "r_cell": -0.029885729774832726,
+          "r_donor_study_adj": 0.09874526754360019
+        },
+        {
+          "pathway": "G2-M Checkpoint",
+          "r_cell": -0.028451820835471153,
+          "r_donor_study_adj": -0.2647858936129255
+        },
+        {
+          "pathway": "Myogenesis",
+          "r_cell": 0.027557941153645515,
+          "r_donor_study_adj": 0.20814538072166444
+        },
+        {
+          "pathway": "TGF-beta Signaling",
+          "r_cell": -0.026652637869119644,
+          "r_donor_study_adj": -0.06259733197659516
+        },
+        {
+          "pathway": "IL-2/STAT5 Signaling",
+          "r_cell": -0.0205349400639534,
+          "r_donor_study_adj": -0.01249825219334582
+        },
+        {
+          "pathway": "Xenobiotic Metabolism",
+          "r_cell": 0.01449495367705822,
+          "r_donor_study_adj": 0.1058758955570238
+        },
+        {
+          "pathway": "Androgen Response",
+          "r_cell": -0.01198927778750658,
+          "r_donor_study_adj": 0.016398687295993225
+        },
+        {
+          "pathway": "IL-6/JAK/STAT3 Signaling",
+          "r_cell": -0.011714351363480091,
+          "r_donor_study_adj": -0.09932246242904731
+        },
+        {
+          "pathway": "Cholesterol Homeostasis",
+          "r_cell": -0.0066900551319122314,
+          "r_donor_study_adj": 0.15315442951440533
+        },
+        {
+          "pathway": "Reactive Oxygen Species Pathway",
+          "r_cell": -0.005827436223626137,
+          "r_donor_study_adj": 0.08678314851095371
+        }
+      ],
+      "L17_2415": [
+        {
+          "pathway": "Oxidative Phosphorylation",
+          "r_cell": -0.40592828392982483,
+          "r_donor_study_adj": -0.378569796212807
+        },
+        {
+          "pathway": "Reactive Oxygen Species Pathway",
+          "r_cell": -0.40446776151657104,
+          "r_donor_study_adj": -0.47658109250398006
+        },
+        {
+          "pathway": "Cholesterol Homeostasis",
+          "r_cell": -0.3758693039417267,
+          "r_donor_study_adj": -0.40386861382618666
+        },
+        {
+          "pathway": "Adipogenesis",
+          "r_cell": -0.3528843820095062,
+          "r_donor_study_adj": -0.4006095590732014
+        },
+        {
+          "pathway": "Complement",
+          "r_cell": -0.31984296441078186,
+          "r_donor_study_adj": -0.44121144728499645
+        },
+        {
+          "pathway": "Fatty Acid Metabolism",
+          "r_cell": -0.2940453886985779,
+          "r_donor_study_adj": -0.203603883236322
+        },
+        {
+          "pathway": "Mitotic Spindle",
+          "r_cell": 0.29028642177581787,
+          "r_donor_study_adj": 0.44045414690125934
+        },
+        {
+          "pathway": "p53 Pathway",
+          "r_cell": -0.28934919834136963,
+          "r_donor_study_adj": -0.335155710143543
+        },
+        {
+          "pathway": "Xenobiotic Metabolism",
+          "r_cell": -0.28912726044654846,
+          "r_donor_study_adj": -0.31676890226443766
+        },
+        {
+          "pathway": "Coagulation",
+          "r_cell": -0.27289944887161255,
+          "r_donor_study_adj": -0.38793430024180686
+        },
+        {
+          "pathway": "mTORC1 Signaling",
+          "r_cell": -0.2551654279232025,
+          "r_donor_study_adj": -0.14881488413879762
+        },
+        {
+          "pathway": "Pperoxisome",
+          "r_cell": -0.22560155391693115,
+          "r_donor_study_adj": -0.18774849307575947
+        },
+        {
+          "pathway": "Glycolysis",
+          "r_cell": -0.22141402959823608,
+          "r_donor_study_adj": -0.2740415559042258
+        },
+        {
+          "pathway": "Myc Targets V1",
+          "r_cell": -0.2109786719083786,
+          "r_donor_study_adj": -0.05200533267303486
+        },
+        {
+          "pathway": "Apoptosis",
+          "r_cell": -0.1978333294391632,
+          "r_donor_study_adj": -0.24523990101956464
+        },
+        {
+          "pathway": "Protein Secretion",
+          "r_cell": -0.18213801085948944,
+          "r_donor_study_adj": -0.12393718023083394
+        },
+        {
+          "pathway": "Hypoxia",
+          "r_cell": -0.15533547103405,
+          "r_donor_study_adj": -0.26666845037638937
+        },
+        {
+          "pathway": "Hedgehog Signaling",
+          "r_cell": 0.15414835512638092,
+          "r_donor_study_adj": 0.13455783330921678
+        },
+        {
+          "pathway": "UV Response Dn",
+          "r_cell": 0.15407595038414001,
+          "r_donor_study_adj": 0.055221981643409614
+        },
+        {
+          "pathway": "Wnt-beta Catenin Signaling",
+          "r_cell": 0.14753662049770355,
+          "r_donor_study_adj": 0.16072301581621043
+        },
+        {
+          "pathway": "UV Response Up",
+          "r_cell": -0.1469249427318573,
+          "r_donor_study_adj": -0.19067971649769316
+        },
+        {
+          "pathway": "PI3K/AKT/mTOR  Signaling",
+          "r_cell": -0.14630377292633057,
+          "r_donor_study_adj": -0.18725024858982392
+        },
+        {
+          "pathway": "Interferon Alpha Response",
+          "r_cell": -0.13776570558547974,
+          "r_donor_study_adj": 0.003694594642724085
+        },
+        {
+          "pathway": "DNA Repair",
+          "r_cell": -0.13629168272018433,
+          "r_donor_study_adj": -0.19263198585047656
+        },
+        {
+          "pathway": "Pancreas Beta Cells",
+          "r_cell": -0.13176915049552917,
+          "r_donor_study_adj": -0.3466285835274405
+        },
+        {
+          "pathway": "Allograft Rejection",
+          "r_cell": -0.1273588091135025,
+          "r_donor_study_adj": -0.15325728104394537
+        },
+        {
+          "pathway": "Angiogenesis",
+          "r_cell": -0.1253282129764557,
+          "r_donor_study_adj": -0.25371110075662195
+        },
+        {
+          "pathway": "Apical Surface",
+          "r_cell": 0.12333275377750397,
+          "r_donor_study_adj": 0.15807638970033058
+        },
+        {
+          "pathway": "Epithelial Mesenchymal Transition",
+          "r_cell": -0.11344341188669205,
+          "r_donor_study_adj": -0.3176014774096286
+        },
+        {
+          "pathway": "TGF-beta Signaling",
+          "r_cell": 0.10785309225320816,
+          "r_donor_study_adj": 0.04025143590736178
+        },
+        {
+          "pathway": "KRAS Signaling Up",
+          "r_cell": -0.10694285482168198,
+          "r_donor_study_adj": -0.09512265838388445
+        },
+        {
+          "pathway": "Bile Acid Metabolism",
+          "r_cell": -0.10476129502058029,
+          "r_donor_study_adj": -0.09859372702847198
+        },
+        {
+          "pathway": "IL-2/STAT5 Signaling",
+          "r_cell": -0.10153951495885849,
+          "r_donor_study_adj": -0.3012927063450119
+        },
+        {
+          "pathway": "G2-M Checkpoint",
+          "r_cell": 0.0976165160536766,
+          "r_donor_study_adj": 0.3516753820439213
+        },
+        {
+          "pathway": "heme Metabolism",
+          "r_cell": -0.08987154066562653,
+          "r_donor_study_adj": -0.208809884404721
+        },
+        {
+          "pathway": "Interferon Gamma Response",
+          "r_cell": -0.08433844894170761,
+          "r_donor_study_adj": 0.014518852770585742
+        },
+        {
+          "pathway": "Apical Junction",
+          "r_cell": -0.08359963446855545,
+          "r_donor_study_adj": -0.07769144712817694
+        },
+        {
+          "pathway": "IL-6/JAK/STAT3 Signaling",
+          "r_cell": 0.07965729385614395,
+          "r_donor_study_adj": 0.003292725526447589
+        },
+        {
+          "pathway": "Spermatogenesis",
+          "r_cell": 0.06367070972919464,
+          "r_donor_study_adj": 0.17119771940155054
+        },
+        {
+          "pathway": "Unfolded Protein Response",
+          "r_cell": -0.06227295100688934,
+          "r_donor_study_adj": 0.001622932278178709
+        },
+        {
+          "pathway": "Estrogen Response Late",
+          "r_cell": -0.06006726622581482,
+          "r_donor_study_adj": -0.10939419589423091
+        },
+        {
+          "pathway": "Estrogen Response Early",
+          "r_cell": 0.050394244492053986,
+          "r_donor_study_adj": -0.05119227837779107
+        },
+        {
+          "pathway": "Myc Targets V2",
+          "r_cell": 0.03885772451758385,
+          "r_donor_study_adj": 0.2708252654084565
+        },
+        {
+          "pathway": "KRAS Signaling Dn",
+          "r_cell": 0.035654790699481964,
+          "r_donor_study_adj": 0.09122082274466732
+        },
+        {
+          "pathway": "Myogenesis",
+          "r_cell": -0.025441695004701614,
+          "r_donor_study_adj": -0.15187093255671213
+        },
+        {
+          "pathway": "Inflammatory Response",
+          "r_cell": 0.02075062319636345,
+          "r_donor_study_adj": 0.015896444376271853
+        },
+        {
+          "pathway": "E2F Targets",
+          "r_cell": -0.01761537417769432,
+          "r_donor_study_adj": 0.22679772079928184
+        },
+        {
+          "pathway": "Notch Signaling",
+          "r_cell": 0.0157256331294775,
+          "r_donor_study_adj": 0.07436809851659554
+        },
+        {
+          "pathway": "TNF-alpha Signaling via NF-kB",
+          "r_cell": 0.015398974530398846,
+          "r_donor_study_adj": -0.05467228721699662
+        },
+        {
+          "pathway": "Androgen Response",
+          "r_cell": -0.012448661960661411,
+          "r_donor_study_adj": -0.0687326143530407
+        }
+      ],
+      "L17_1785": [
+        {
+          "pathway": "Apoptosis",
+          "r_cell": 0.34372323751449585,
+          "r_donor_study_adj": 0.32477075902219016
+        },
+        {
+          "pathway": "Hypoxia",
+          "r_cell": 0.34328263998031616,
+          "r_donor_study_adj": 0.31796732092174135
+        },
+        {
+          "pathway": "Allograft Rejection",
+          "r_cell": 0.3169173300266266,
+          "r_donor_study_adj": 0.2068313512017891
+        },
+        {
+          "pathway": "UV Response Up",
+          "r_cell": 0.313366174697876,
+          "r_donor_study_adj": 0.24558976631608945
+        },
+        {
+          "pathway": "mTORC1 Signaling",
+          "r_cell": 0.3124394416809082,
+          "r_donor_study_adj": 0.29651045253033204
+        },
+        {
+          "pathway": "Oxidative Phosphorylation",
+          "r_cell": 0.3054230809211731,
+          "r_donor_study_adj": 0.37396070484073973
+        },
+        {
+          "pathway": "p53 Pathway",
+          "r_cell": 0.3033728003501892,
+          "r_donor_study_adj": 0.35095091243494214
+        },
+        {
+          "pathway": "Adipogenesis",
+          "r_cell": 0.30149516463279724,
+          "r_donor_study_adj": 0.3660231755076874
+        },
+        {
+          "pathway": "Myc Targets V1",
+          "r_cell": 0.2972339689731598,
+          "r_donor_study_adj": 0.313963741062425
+        },
+        {
+          "pathway": "PI3K/AKT/mTOR  Signaling",
+          "r_cell": 0.2948044538497925,
+          "r_donor_study_adj": 0.24802330932078545
+        },
+        {
+          "pathway": "Complement",
+          "r_cell": 0.28082919120788574,
+          "r_donor_study_adj": 0.2503246599197492
+        },
+        {
+          "pathway": "Fatty Acid Metabolism",
+          "r_cell": 0.280638188123703,
+          "r_donor_study_adj": 0.34352177628521396
+        },
+        {
+          "pathway": "Coagulation",
+          "r_cell": 0.2713029086589813,
+          "r_donor_study_adj": 0.28619008927447187
+        },
+        {
+          "pathway": "Reactive Oxygen Species Pathway",
+          "r_cell": 0.26857876777648926,
+          "r_donor_study_adj": 0.37335531468657324
+        },
+        {
+          "pathway": "Unfolded Protein Response",
+          "r_cell": 0.25143933296203613,
+          "r_donor_study_adj": 0.2754418692647097
+        },
+        {
+          "pathway": "IL-2/STAT5 Signaling",
+          "r_cell": 0.24674461781978607,
+          "r_donor_study_adj": 0.28840987742826013
+        },
+        {
+          "pathway": "Epithelial Mesenchymal Transition",
+          "r_cell": 0.2381511777639389,
+          "r_donor_study_adj": 0.3140922590833916
+        },
+        {
+          "pathway": "Glycolysis",
+          "r_cell": 0.22689910233020782,
+          "r_donor_study_adj": 0.37060559462474324
+        },
+        {
+          "pathway": "Xenobiotic Metabolism",
+          "r_cell": 0.22555114328861237,
+          "r_donor_study_adj": 0.2867148933042592
+        },
+        {
+          "pathway": "Interferon Gamma Response",
+          "r_cell": 0.22522816061973572,
+          "r_donor_study_adj": 0.0646493003695131
+        },
+        {
+          "pathway": "Cholesterol Homeostasis",
+          "r_cell": 0.2193010151386261,
+          "r_donor_study_adj": 0.38229501251599685
+        },
+        {
+          "pathway": "KRAS Signaling Up",
+          "r_cell": 0.2157907634973526,
+          "r_donor_study_adj": 0.08092168211622643
+        },
+        {
+          "pathway": "Protein Secretion",
+          "r_cell": 0.21145160496234894,
+          "r_donor_study_adj": 0.36677171148275856
+        },
+        {
+          "pathway": "DNA Repair",
+          "r_cell": 0.20703455805778503,
+          "r_donor_study_adj": 0.3149221720909207
+        },
+        {
+          "pathway": "Angiogenesis",
+          "r_cell": 0.20700585842132568,
+          "r_donor_study_adj": 0.2197994355520355
+        },
+        {
+          "pathway": "TNF-alpha Signaling via NF-kB",
+          "r_cell": 0.2029481828212738,
+          "r_donor_study_adj": 0.15326060063129152
+        },
+        {
+          "pathway": "Apical Junction",
+          "r_cell": 0.19747726619243622,
+          "r_donor_study_adj": 0.2128515470361117
+        },
+        {
+          "pathway": "Pancreas Beta Cells",
+          "r_cell": 0.19333776831626892,
+          "r_donor_study_adj": 0.4162903043595802
+        },
+        {
+          "pathway": "Interferon Alpha Response",
+          "r_cell": 0.18981769680976868,
+          "r_donor_study_adj": 0.031476682032724135
+        },
+        {
+          "pathway": "Inflammatory Response",
+          "r_cell": 0.16220149397850037,
+          "r_donor_study_adj": 0.12822575039213413
+        },
+        {
+          "pathway": "TGF-beta Signaling",
+          "r_cell": 0.1579742133617401,
+          "r_donor_study_adj": 0.0828504734402981
+        },
+        {
+          "pathway": "Myogenesis",
+          "r_cell": 0.15582717955112457,
+          "r_donor_study_adj": 0.06284070425401707
+        },
+        {
+          "pathway": "IL-6/JAK/STAT3 Signaling",
+          "r_cell": 0.15252117812633514,
+          "r_donor_study_adj": 0.2654450887940811
+        },
+        {
+          "pathway": "heme Metabolism",
+          "r_cell": 0.14101406931877136,
+          "r_donor_study_adj": 0.15337270768972108
+        },
+        {
+          "pathway": "Pperoxisome",
+          "r_cell": 0.11386720091104507,
+          "r_donor_study_adj": 0.1793848435235792
+        },
+        {
+          "pathway": "E2F Targets",
+          "r_cell": 0.10477599501609802,
+          "r_donor_study_adj": -0.035113627827114725
+        },
+        {
+          "pathway": "Spermatogenesis",
+          "r_cell": -0.09502331912517548,
+          "r_donor_study_adj": -0.16427224617419184
+        },
+        {
+          "pathway": "Androgen Response",
+          "r_cell": 0.0890275090932846,
+          "r_donor_study_adj": 0.14568304501410956
+        },
+        {
+          "pathway": "Mitotic Spindle",
+          "r_cell": -0.08365900069475174,
+          "r_donor_study_adj": -0.19531396608474244
+        },
+        {
+          "pathway": "Myc Targets V2",
+          "r_cell": 0.06900753080844879,
+          "r_donor_study_adj": 0.005493356633910289
+        },
+        {
+          "pathway": "Estrogen Response Late",
+          "r_cell": 0.06717012077569962,
+          "r_donor_study_adj": 0.1523202146889619
+        },
+        {
+          "pathway": "G2-M Checkpoint",
+          "r_cell": 0.060500368475914,
+          "r_donor_study_adj": -0.1162703450119964
+        },
+        {
+          "pathway": "Bile Acid Metabolism",
+          "r_cell": -0.05998557060956955,
+          "r_donor_study_adj": -0.061599788872781815
+        },
+        {
+          "pathway": "Estrogen Response Early",
+          "r_cell": -0.05293761193752289,
+          "r_donor_study_adj": 0.09691468699934742
+        },
+        {
+          "pathway": "Wnt-beta Catenin Signaling",
+          "r_cell": -0.050738733261823654,
+          "r_donor_study_adj": 0.10671978772652284
+        },
+        {
+          "pathway": "Notch Signaling",
+          "r_cell": -0.04275937378406525,
+          "r_donor_study_adj": -0.003739470096332456
+        },
+        {
+          "pathway": "Apical Surface",
+          "r_cell": 0.03967918083071709,
+          "r_donor_study_adj": 0.01659098226253857
+        },
+        {
+          "pathway": "KRAS Signaling Dn",
+          "r_cell": -0.021364247426390648,
+          "r_donor_study_adj": 0.029953996683254096
+        },
+        {
+          "pathway": "UV Response Dn",
+          "r_cell": 0.009088510647416115,
+          "r_donor_study_adj": 0.04837074203426652
+        },
+        {
+          "pathway": "Hedgehog Signaling",
+          "r_cell": 0.005896738264709711,
+          "r_donor_study_adj": 0.057910081533392194
+        }
+      ],
+      "L17_1326": [
+        {
+          "pathway": "Complement",
+          "r_cell": 0.193409726023674,
+          "r_donor_study_adj": 0.24785183706646027
+        },
+        {
+          "pathway": "Adipogenesis",
+          "r_cell": 0.17162491381168365,
+          "r_donor_study_adj": 0.2328123617035428
+        },
+        {
+          "pathway": "IL-2/STAT5 Signaling",
+          "r_cell": 0.16609151661396027,
+          "r_donor_study_adj": 0.13425786987131874
+        },
+        {
+          "pathway": "Cholesterol Homeostasis",
+          "r_cell": 0.16077649593353271,
+          "r_donor_study_adj": 0.15911344660524152
+        },
+        {
+          "pathway": "Xenobiotic Metabolism",
+          "r_cell": 0.15469890832901,
+          "r_donor_study_adj": 0.15821636527608962
+        },
+        {
+          "pathway": "Coagulation",
+          "r_cell": 0.1532244235277176,
+          "r_donor_study_adj": 0.1939735608191699
+        },
+        {
+          "pathway": "Reactive Oxygen Species Pathway",
+          "r_cell": 0.15034259855747223,
+          "r_donor_study_adj": 0.20390056407630033
+        },
+        {
+          "pathway": "heme Metabolism",
+          "r_cell": 0.12574851512908936,
+          "r_donor_study_adj": 0.21866675320349804
+        },
+        {
+          "pathway": "Angiogenesis",
+          "r_cell": 0.1182921901345253,
+          "r_donor_study_adj": 0.21882319542012746
+        },
+        {
+          "pathway": "UV Response Up",
+          "r_cell": 0.11609303206205368,
+          "r_donor_study_adj": 0.22158035838625123
+        },
+        {
+          "pathway": "Apoptosis",
+          "r_cell": 0.11449198424816132,
+          "r_donor_study_adj": 0.22813801479828086
+        },
+        {
+          "pathway": "KRAS Signaling Up",
+          "r_cell": 0.111964151263237,
+          "r_donor_study_adj": 0.12593263248494102
+        },
+        {
+          "pathway": "Wnt-beta Catenin Signaling",
+          "r_cell": 0.10122409462928772,
+          "r_donor_study_adj": -0.024317000183866188
+        },
+        {
+          "pathway": "IL-6/JAK/STAT3 Signaling",
+          "r_cell": 0.10101340711116791,
+          "r_donor_study_adj": 0.10522470730992259
+        },
+        {
+          "pathway": "Fatty Acid Metabolism",
+          "r_cell": 0.09818056225776672,
+          "r_donor_study_adj": 0.15807639236237536
+        },
+        {
+          "pathway": "mTORC1 Signaling",
+          "r_cell": 0.09425774961709976,
+          "r_donor_study_adj": 0.12668162627165702
+        },
+        {
+          "pathway": "Epithelial Mesenchymal Transition",
+          "r_cell": 0.09390304237604141,
+          "r_donor_study_adj": 0.1939315482100968
+        },
+        {
+          "pathway": "PI3K/AKT/mTOR  Signaling",
+          "r_cell": 0.08818032592535019,
+          "r_donor_study_adj": 0.18293903368396217
+        },
+        {
+          "pathway": "Inflammatory Response",
+          "r_cell": 0.08476630598306656,
+          "r_donor_study_adj": 0.0416832409002136
+        },
+        {
+          "pathway": "Protein Secretion",
+          "r_cell": 0.08173733204603195,
+          "r_donor_study_adj": 0.0028151406043467183
+        },
+        {
+          "pathway": "Allograft Rejection",
+          "r_cell": 0.07797970622777939,
+          "r_donor_study_adj": 0.07053542927405734
+        },
+        {
+          "pathway": "Hypoxia",
+          "r_cell": 0.07757433503866196,
+          "r_donor_study_adj": 0.169783585838332
+        },
+        {
+          "pathway": "Oxidative Phosphorylation",
+          "r_cell": 0.07082919776439667,
+          "r_donor_study_adj": 0.1334222572502206
+        },
+        {
+          "pathway": "KRAS Signaling Dn",
+          "r_cell": -0.06803714483976364,
+          "r_donor_study_adj": -0.09887190275567351
+        },
+        {
+          "pathway": "Androgen Response",
+          "r_cell": 0.06442109495401382,
+          "r_donor_study_adj": 0.07693125856788101
+        },
+        {
+          "pathway": "TGF-beta Signaling",
+          "r_cell": 0.058685850352048874,
+          "r_donor_study_adj": 0.18218292318202625
+        },
+        {
+          "pathway": "TNF-alpha Signaling via NF-kB",
+          "r_cell": 0.05792912095785141,
+          "r_donor_study_adj": 0.07843716467359578
+        },
+        {
+          "pathway": "Myc Targets V2",
+          "r_cell": -0.056835152208805084,
+          "r_donor_study_adj": -0.06408664739256006
+        },
+        {
+          "pathway": "Apical Junction",
+          "r_cell": 0.05008349195122719,
+          "r_donor_study_adj": 0.03274645417570825
+        },
+        {
+          "pathway": "Apical Surface",
+          "r_cell": 0.047647200524806976,
+          "r_donor_study_adj": 0.11780141027686775
+        },
+        {
+          "pathway": "Interferon Gamma Response",
+          "r_cell": 0.04364112392067909,
+          "r_donor_study_adj": 0.010751440903685877
+        },
+        {
+          "pathway": "UV Response Dn",
+          "r_cell": 0.04337185248732567,
+          "r_donor_study_adj": 0.042111716755535385
+        },
+        {
+          "pathway": "Pperoxisome",
+          "r_cell": 0.040389835834503174,
+          "r_donor_study_adj": 0.05988301977879436
+        },
+        {
+          "pathway": "p53 Pathway",
+          "r_cell": 0.03725051134824753,
+          "r_donor_study_adj": 0.18518496659273587
+        },
+        {
+          "pathway": "Myc Targets V1",
+          "r_cell": -0.03581591323018074,
+          "r_donor_study_adj": 0.033354824025418575
+        },
+        {
+          "pathway": "Unfolded Protein Response",
+          "r_cell": -0.034397292882204056,
+          "r_donor_study_adj": 0.08282123115573041
+        },
+        {
+          "pathway": "Notch Signaling",
+          "r_cell": 0.03375907614827156,
+          "r_donor_study_adj": -0.10752640723074755
+        },
+        {
+          "pathway": "Pancreas Beta Cells",
+          "r_cell": 0.03173287585377693,
+          "r_donor_study_adj": 0.13237261460891595
+        },
+        {
+          "pathway": "Glycolysis",
+          "r_cell": 0.030371233820915222,
+          "r_donor_study_adj": 0.10862754926718067
+        },
+        {
+          "pathway": "G2-M Checkpoint",
+          "r_cell": -0.024176552891731262,
+          "r_donor_study_adj": -0.046009678583161844
+        },
+        {
+          "pathway": "DNA Repair",
+          "r_cell": 0.020924247801303864,
+          "r_donor_study_adj": 0.09787186638877739
+        },
+        {
+          "pathway": "Interferon Alpha Response",
+          "r_cell": 0.01691676303744316,
+          "r_donor_study_adj": 0.015965038219376185
+        },
+        {
+          "pathway": "Myogenesis",
+          "r_cell": 0.01668120175600052,
+          "r_donor_study_adj": 0.021545474953986416
+        },
+        {
+          "pathway": "E2F Targets",
+          "r_cell": -0.013604408130049706,
+          "r_donor_study_adj": -0.054821972293229625
+        },
+        {
+          "pathway": "Bile Acid Metabolism",
+          "r_cell": 0.013331817463040352,
+          "r_donor_study_adj": -0.005564849045985536
+        },
+        {
+          "pathway": "Mitotic Spindle",
+          "r_cell": 0.012967050075531006,
+          "r_donor_study_adj": -0.13778263018259826
+        },
+        {
+          "pathway": "Hedgehog Signaling",
+          "r_cell": -0.007723576854914427,
+          "r_donor_study_adj": -0.00923743437613456
+        },
+        {
+          "pathway": "Spermatogenesis",
+          "r_cell": -0.004967033863067627,
+          "r_donor_study_adj": -0.006819698925399853
+        },
+        {
+          "pathway": "Estrogen Response Early",
+          "r_cell": -0.004690634086728096,
+          "r_donor_study_adj": 0.04670706994646836
+        },
+        {
+          "pathway": "Estrogen Response Late",
+          "r_cell": 0.0019890028052031994,
+          "r_donor_study_adj": 0.06280331378031835
+        }
+      ]
+    },
+    "lit_modules": {
+      "L16_2969": [
+        {
+          "module": "LIT_IPF_SPP1_Macrophage",
+          "r_cell": -0.03250277042388916,
+          "r_donor_study_adj": 0.02630298606105006
+        },
+        {
+          "module": "LIT_IPF_Aberrant_Basaloid",
+          "r_cell": -0.0727725699543953,
+          "r_donor_study_adj": -0.015613010892315265
+        },
+        {
+          "module": "LIT_IPF_Myofibroblast_ECM",
+          "r_cell": -0.019814161583781242,
+          "r_donor_study_adj": 0.07530348979899773
+        },
+        {
+          "module": "LIT_Ribosomal_RPL_RPS",
+          "r_cell": -0.09246891736984253,
+          "r_donor_study_adj": 0.15141228724240846
+        }
+      ],
+      "L17_2415": [
+        {
+          "module": "LIT_IPF_SPP1_Macrophage",
+          "r_cell": -0.279958575963974,
+          "r_donor_study_adj": -0.38004517921816283
+        },
+        {
+          "module": "LIT_IPF_Aberrant_Basaloid",
+          "r_cell": -0.3080630302429199,
+          "r_donor_study_adj": -0.3636773629420579
+        },
+        {
+          "module": "LIT_IPF_Myofibroblast_ECM",
+          "r_cell": -0.0036366176791489124,
+          "r_donor_study_adj": -0.21393621373613889
+        },
+        {
+          "module": "LIT_Ribosomal_RPL_RPS",
+          "r_cell": -0.2569109797477722,
+          "r_donor_study_adj": -0.3259433275717454
+        }
+      ],
+      "L17_1785": [
+        {
+          "module": "LIT_IPF_SPP1_Macrophage",
+          "r_cell": 0.18733616173267365,
+          "r_donor_study_adj": 0.3521445761005117
+        },
+        {
+          "module": "LIT_IPF_Aberrant_Basaloid",
+          "r_cell": 0.25592878460884094,
+          "r_donor_study_adj": 0.3350016118737666
+        },
+        {
+          "module": "LIT_IPF_Myofibroblast_ECM",
+          "r_cell": 0.10517562180757523,
+          "r_donor_study_adj": 0.1277074860125883
+        },
+        {
+          "module": "LIT_Ribosomal_RPL_RPS",
+          "r_cell": 0.1799139529466629,
+          "r_donor_study_adj": 0.2821140661789934
+        }
+      ],
+      "L17_1326": [
+        {
+          "module": "LIT_IPF_SPP1_Macrophage",
+          "r_cell": 0.1744062900543213,
+          "r_donor_study_adj": 0.035830712691171024
+        },
+        {
+          "module": "LIT_IPF_Aberrant_Basaloid",
+          "r_cell": 0.15669244527816772,
+          "r_donor_study_adj": 0.2008040898642652
+        },
+        {
+          "module": "LIT_IPF_Myofibroblast_ECM",
+          "r_cell": 0.05063815414905548,
+          "r_donor_study_adj": 0.1271203440024641
+        },
+        {
+          "module": "LIT_Ribosomal_RPL_RPS",
+          "r_cell": -0.025053272023797035,
+          "r_donor_study_adj": 0.013211268370967297
+        }
+      ]
+    },
+    "rand10_L16_max_abs_r": {
+      "rand_L16_121": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_367": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_822": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_1635": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_1681": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_1706": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_2150": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_2944": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_2963": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      },
+      "rand_L16_3917": {
+        "max_abs_r_cell_hallmark50": 0.0,
+        "max_abs_r_donor_hallmark50": 0.0
+      }
+    },
+    "top_genes_L16_2969": {
+      "top15_pos": [
+        {
+          "gene": "DNAH12",
+          "r_cell": 0.3717072624215262,
+          "n_expr_cells": 2235
+        },
+        {
+          "gene": "LRRIQ1",
+          "r_cell": 0.36744163576105765,
+          "n_expr_cells": 2394
+        },
+        {
+          "gene": "TPPP3",
+          "r_cell": 0.35945063163534113,
+          "n_expr_cells": 2593
+        },
+        {
+          "gene": "CFAP276",
+          "r_cell": 0.3576141788259879,
+          "n_expr_cells": 1839
+        },
+        {
+          "gene": "CFAP43",
+          "r_cell": 0.3572928010641255,
+          "n_expr_cells": 2269
+        },
+        {
+          "gene": "DNAH9",
+          "r_cell": 0.34981370245552246,
+          "n_expr_cells": 1928
+        },
+        {
+          "gene": "RSPH1",
+          "r_cell": 0.349316045663873,
+          "n_expr_cells": 3088
+        },
+        {
+          "gene": "PIERCE1",
+          "r_cell": 0.34928315050782505,
+          "n_expr_cells": 2383
+        },
+        {
+          "gene": "CFAP90",
+          "r_cell": 0.34878432445280627,
+          "n_expr_cells": 2149
+        },
+        {
+          "gene": "CDHR3",
+          "r_cell": 0.34872162048887495,
+          "n_expr_cells": 1692
+        },
+        {
+          "gene": "CIMAP3",
+          "r_cell": 0.34802005449066586,
+          "n_expr_cells": 2217
+        },
+        {
+          "gene": "DYNLRB2",
+          "r_cell": 0.34469591003977906,
+          "n_expr_cells": 1954
+        },
+        {
+          "gene": "DNAH5",
+          "r_cell": 0.3428575721883799,
+          "n_expr_cells": 2596
+        },
+        {
+          "gene": "CFAP52",
+          "r_cell": 0.34260480544409766,
+          "n_expr_cells": 1612
+        },
+        {
+          "gene": "SPMIP6",
+          "r_cell": 0.3422757079865146,
+          "n_expr_cells": 3057
+        }
+      ],
+      "top15_neg": [
+        {
+          "gene": "SH3BGRL3",
+          "r_cell": -0.12850918330900712,
+          "n_expr_cells": 9172
+        },
+        {
+          "gene": "B2M",
+          "r_cell": -0.11703406722857797,
+          "n_expr_cells": 14087
+        },
+        {
+          "gene": "TPT1",
+          "r_cell": -0.11244098220466689,
+          "n_expr_cells": 11790
+        },
+        {
+          "gene": "TMSB4X",
+          "r_cell": -0.11239020799517364,
+          "n_expr_cells": 12799
+        },
+        {
+          "gene": "OAZ1",
+          "r_cell": -0.10984396105316035,
+          "n_expr_cells": 9757
+        },
+        {
+          "gene": "VIM",
+          "r_cell": -0.10833737327786631,
+          "n_expr_cells": 10575
+        },
+        {
+          "gene": "ARPC3",
+          "r_cell": -0.1074856776794388,
+          "n_expr_cells": 7485
+        },
+        {
+          "gene": "ARPC2",
+          "r_cell": -0.10722959594767899,
+          "n_expr_cells": 8779
+        },
+        {
+          "gene": "ACTB",
+          "r_cell": -0.10509410378994252,
+          "n_expr_cells": 13531
+        },
+        {
+          "gene": "TMSB10",
+          "r_cell": -0.1047797495047078,
+          "n_expr_cells": 11945
+        },
+        {
+          "gene": "LYZ",
+          "r_cell": -0.1037182575574375,
+          "n_expr_cells": 5082
+        },
+        {
+          "gene": "RPS29",
+          "r_cell": -0.10211234733433425,
+          "n_expr_cells": 9974
+        },
+        {
+          "gene": "ARPC5",
+          "r_cell": -0.10147598053045287,
+          "n_expr_cells": 6531
+        },
+        {
+          "gene": "TYROBP",
+          "r_cell": -0.10000881115552487,
+          "n_expr_cells": 6731
+        },
+        {
+          "gene": "CYBA",
+          "r_cell": -0.09885617228971927,
+          "n_expr_cells": 8760
+        }
+      ]
+    }
+  },
+  "elapsed_sec": 73.7061915397644
+}

@@ -10,8 +10,10 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-RAW = Path(r"C:\Users\pc\.gemini\antigravity\brain\302fd59b-9c8d-4f8b-af61-7539f8335ed0\scratch\server_raw")
-OUT_DIR = Path(r"c:\Users\pc\Desktop\改稿\第二篇_晚层超级神经元\figures")
+REPO_ROOT = Path(__file__).resolve().parents[2]
+RAW = REPO_ROOT / "source_data" / "summaries"
+OUT_DIR = REPO_ROOT / "outputs" / "figures"
+OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 prot = json.loads((RAW / "protein_causal_clamp_summary.json").read_text())
 extra = json.loads((RAW / "sec2_extra_bg_clamp_summary.json").read_text())

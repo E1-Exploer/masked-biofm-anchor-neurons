@@ -1,0 +1,59 @@
+{
+  "sha256": "80c490c5aafb8d985a6cca4d321685dfb8cba76b2f2027869cb15d3d1f2fefe1",
+  "bf16_acc": 0.9713,
+  "n_mm_test": 4899,
+  "n_total_test": 7399,
+  "pred_shift": 1.9856,
+  "pred_dir": "Mac_to_Mono (+)",
+  "obs_dir": "Mac_to_Mono (+)",
+  "dir_hit": true,
+  "overlap_thm1_vs_mag": 3,
+  "arms": {
+    "unprot": {
+      "mm_flip_pct": 3.1,
+      "mac_to_mono": 86,
+      "mono_to_mac": 66,
+      "kappa": 0.132,
+      "mm_margin_shift": 0.109,
+      "all_flip_pct": 3.05,
+      "jsd": 0.000141
+    },
+    "theorem1": {
+      "mm_flip_pct": 2.92,
+      "mac_to_mono": 70,
+      "mono_to_mac": 73,
+      "kappa": 0.021,
+      "mm_margin_shift": -0.7142,
+      "all_flip_pct": 2.97,
+      "jsd": 0.000121
+    },
+    "mag_only": {
+      "mm_flip_pct": 2.74,
+      "mac_to_mono": 72,
+      "mono_to_mac": 62,
+      "kappa": 0.075,
+      "mm_margin_shift": -0.2398,
+      "all_flip_pct": 2.95,
+      "jsd": 0.000154
+    },
+    "rand_3s": {
+      "mm_flip_pct": 3.0467,
+      "mac_to_mono": 83.3333,
+      "mono_to_mac": 66.0,
+      "kappa": 0.1167,
+      "mm_margin_shift": 0.1712,
+      "all_flip_pct": 3.1767,
+      "jsd": 0.0002
+    },
+    "bias_shift": {
+      "mm_flip_pct": 3.21,
+      "mac_to_mono": 89,
+      "mono_to_mac": 68,
+      "kappa": 0.134,
+      "mm_margin_shift": 0.152,
+      "all_flip_pct": 2.99,
+      "jsd": 0.000246
+    }
+  },
+  "elapsed_sec": 906.5
+}

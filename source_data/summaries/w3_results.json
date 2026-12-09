@@ -1,0 +1,72 @@
+{
+  "w3_1_verdict": "STOP_ENTROPY_NEURON -> CONSTANT_READOUT_BIAS_CHANNEL",
+  "w3_1_svd_readout_row_pct": 95.49,
+  "w3_1_ln_surrogate_frac": -0.0423,
+  "w3_2_verdict": "STOP_SCALAR_LEVEL -> NEURON_IS_ATOMIC_UNIT",
+  "w3_2_top1_scalar_frac": -0.0092,
+  "w3_2_top4_scalar_frac": 0.0113,
+  "w3_2_top16_scalar_frac": 0.1487,
+  "w3_2_full_1785_prot_drift_red": 0.9436,
+  "w3_3_tuned_lens_patching": {
+    "l1_tuned_cd8_nk": 0.9972789115646259,
+    "l6_tuned_cd8_nk": 0.9978064695265861,
+    "l10_tuned_cd8_nk": 0.9964875746216855,
+    "l14_tuned_cd8_nk": 0.9972511453561017,
+    "l17_tuned_cd8_nk": 0.9967374704984033,
+    "l18_tuned_cd8_nk": 0.9971956129390531,
+    "l14_direct_cd8_nk": 0.801832569762599,
+    "l18_direct_cd8_nk": 0.9904761904761905,
+    "l15_17_gain_frac": -0.0010331443889073698,
+    "patching_vs_idpp_spearman": NaN,
+    "patching_vs_idpp_pval": NaN,
+    "verdict": "REWRITE_EARLY_READABLE_LATE_WRITEIN"
+  },
+  "w3_4_sink_register": {
+    "top3_heads_drop_frac_sum": 0.12251900814503976,
+    "top5_heads": [
+      {
+        "layer": 17,
+        "head": 12,
+        "h1785_mean": 6.3428955078125,
+        "drop": 0.416259765625,
+        "drop_frac": 0.06158458398799905
+      },
+      {
+        "layer": 17,
+        "head": 14,
+        "h1785_mean": 6.54638671875,
+        "drop": 0.2127685546875,
+        "drop_frac": 0.031478571815566674
+      },
+      {
+        "layer": 16,
+        "head": 4,
+        "h1785_mean": 6.56005859375,
+        "drop": 0.1990966796875,
+        "drop_frac": 0.029455852341474034
+      },
+      {
+        "layer": 16,
+        "head": 5,
+        "h1785_mean": 6.664306640625,
+        "drop": 0.0948486328125,
+        "drop_frac": 0.014032616351517672
+      },
+      {
+        "layer": 16,
+        "head": 17,
+        "h1785_mean": 6.6805419921875,
+        "drop": 0.07861328125,
+        "drop_frac": 0.011630636976032666
+      }
+    ],
+    "register_only_bf16_top1": 0.99560546875,
+    "register_redirect_bf16_top1": 0.931640625,
+    "register_only_nvfp4_dm": -0.010673478454052636,
+    "register_redirect_nvfp4_dm": -0.07389382119270468,
+    "baseline_nvfp4_dm": -0.01851858589570926,
+    "register_only_drift_red": 0.4236342605119935,
+    "register_redirect_drift_red": -2.990251826400298
+  },
+  "part3_elapsed_s": 468.6
+}

@@ -1,0 +1,28 @@
+[Myeloid-DE] Loading HLCA Eval 35k panel, raw counts & exact 218/230 donor split...
+[Myeloid-DE] Matched hallmark genes: ['SPP1', 'FN1', 'MMP7', 'CHI3L1', 'LGMN', 'GPNMB', 'APOE', 'MARCO', 'FABP4']
+  [s=20261205 M1_Unbound  cls       rot_off] Mac% 29.8->21.62, Mono% 6.56->2.09 | Mac_DE(24v58) J=0.6898 (ref=4704,q=4002) | Mono_DE(1v9) J=None (ref=None,q=None, hm_fp=None)
+  [s=20261205 M1_Unbound  cls       rot_on ] Mac% 29.8->29.43, Mono% 6.56->3.99 | Mac_DE(26v59) J=0.7713 (ref=3622,q=3564) | Mono_DE(1v21) J=None (ref=None,q=None, hm_fp=None)
+  [s=20261205 M1_Unbound  mean_pool rot_off] Mac% 29.98->30.06, Mono% 6.37->0.11 | Mac_DE(26v60) J=0.8486 (ref=3804,q=3801) | Mono_DE(0v0) J=None (ref=None,q=None, hm_fp=None)
+  [s=20261205 M1_Unbound  mean_pool rot_on ] Mac% 29.98->36.38, Mono% 6.37->0.74 | Mac_DE(26v61) J=0.8016 (ref=3490,q=3365) | Mono_DE(0v2) J=None (ref=None,q=None, hm_fp=None)
+  [s=20261205 M2_TechCond cls       rot_off] Mac% 29.99->30.22, Mono% 6.3->6.24 | Mac_DE(26v61) J=0.8138 (ref=3443,q=3085) | Mono_DE(9v28) J=0.2077 (ref=477,q=209, hm_fp=[])
+  [s=20261205 M2_TechCond cls       rot_on ] Mac% 29.99->25.7, Mono% 6.3->9.61 | Mac_DE(26v60) J=0.7379 (ref=3352,q=2880) | Mono_DE(10v32) J=0.3724 (ref=794,q=927, hm_fp=['FN1'])
+  [s=20261205 M2_TechCond mean_pool rot_off] Mac% 30.06->30.43, Mono% 6.28->5.85 | Mac_DE(26v61) J=0.9097 (ref=3474,q=3439) | Mono_DE(8v26) J=0.6188 (ref=472,q=441, hm_fp=[])
+  [s=20261205 M2_TechCond mean_pool rot_on ] Mac% 30.06->29.86, Mono% 6.28->6.16 | Mac_DE(26v59) J=0.9375 (ref=3687,q=3602) | Mono_DE(9v27) J=0.6835 (ref=414,q=320, hm_fp=[])
+  [s=20261206 M1_Unbound  cls       rot_off] Mac% 29.95->9.61, Mono% 6.36->8.23 | Mac_DE(17v40) J=0.2562 (ref=3673,q=1123) | Mono_DE(11v25) J=0.0904 (ref=115,q=90, hm_fp=['FN1'])
+  [s=20261206 M1_Unbound  cls       rot_on ] Mac% 29.95->34.24, Mono% 6.36->2.95 | Mac_DE(26v59) J=0.7858 (ref=3661,q=3577) | Mono_DE(4v11) J=0.0462 (ref=43,q=25, hm_fp=[])
+  [s=20261206 M1_Unbound  mean_pool rot_off] Mac% 29.86->32.65, Mono% 6.52->4.24 | Mac_DE(26v60) J=0.8406 (ref=3337,q=3337) | Mono_DE(4v18) J=0.2513 (ref=765,q=460, hm_fp=[])
+  [s=20261206 M1_Unbound  mean_pool rot_on ] Mac% 29.86->35.46, Mono% 6.52->0.13 | Mac_DE(26v61) J=0.823 (ref=3478,q=3382) | Mono_DE(0v0) J=None (ref=None,q=None, hm_fp=None)
+  [s=20261206 M2_TechCond cls       rot_off] Mac% 29.92->21.34, Mono% 6.4->13.33 | Mac_DE(24v56) J=0.6871 (ref=4580,q=3955) | Mono_DE(11v32) J=0.0863 (ref=266,q=137, hm_fp=['SPP1', 'FN1'])
+  [s=20261206 M2_TechCond cls       rot_on ] Mac% 29.92->32.12, Mono% 6.4->15.66 | Mac_DE(26v59) J=0.6689 (ref=3240,q=3115) | Mono_DE(11v33) J=0.0939 (ref=293,q=208, hm_fp=['FN1'])
+  [s=20261206 M2_TechCond mean_pool rot_off] Mac% 29.96->2.01, Mono% 6.32->37.3 | Mac_DE(0v8) J=None (ref=None,q=None) | Mono_DE(10v33) J=0.1584 (ref=806,q=2398, hm_fp=['SPP1', 'FN1', 'CHI3L1', 'GPNMB', 'APOE'])
+  [s=20261206 M2_TechCond mean_pool rot_on ] Mac% 29.96->12.78, Mono% 6.32->21.06 | Mac_DE(22v42) J=0.4986 (ref=4247,q=2558) | Mono_DE(10v33) J=0.1842 (ref=806,q=1888, hm_fp=['SPP1', 'FN1', 'CHI3L1', 'GPNMB', 'APOE', 'MARCO'])
+  [s=20261207 M1_Unbound  cls       rot_off] Mac% 29.46->27.42, Mono% 6.9->7.62 | Mac_DE(26v58) J=0.8183 (ref=3536,q=3361) | Mono_DE(10v30) J=0.2021 (ref=212,q=139, hm_fp=['FN1'])
+  [s=20261207 M1_Unbound  cls       rot_on ] Mac% 29.46->27.09, Mono% 6.9->7.26 | Mac_DE(26v58) J=0.8086 (ref=3536,q=3335) | Mono_DE(10v28) J=0.275 (ref=202,q=104, hm_fp=['FN1'])
+  [s=20261207 M1_Unbound  mean_pool rot_off] Mac% 29.66->21.86, Mono% 6.61->11.92 | Mac_DE(26v51) J=0.6507 (ref=3018,q=2378) | Mono_DE(10v34) J=0.1068 (ref=403,q=167, hm_fp=['SPP1', 'FN1'])
+  [s=20261207 M1_Unbound  mean_pool rot_on ] Mac% 29.66->15.85, Mono% 6.61->20.15 | Mac_DE(19v42) J=0.6802 (ref=5860,q=4636) | Mono_DE(10v34) J=0.0488 (ref=403,q=113, hm_fp=['SPP1', 'FN1'])
+  [s=20261207 M2_TechCond cls       rot_off] Mac% 29.94->28.81, Mono% 6.42->5.67 | Mac_DE(26v59) J=0.8066 (ref=3661,q=3381) | Mono_DE(9v23) J=0.1143 (ref=26,q=13, hm_fp=[])
+  [s=20261207 M2_TechCond cls       rot_on ] Mac% 29.94->24.88, Mono% 6.42->11.2 | Mac_DE(26v56) J=0.7225 (ref=3406,q=2893) | Mono_DE(10v32) J=0.1471 (ref=157,q=233, hm_fp=['SPP1', 'FN1', 'GPNMB', 'APOE'])
+  [s=20261207 M2_TechCond mean_pool rot_off] Mac% 29.79->12.29, Mono% 6.51->17.29 | Mac_DE(18v38) J=0.532 (ref=4502,q=2933) | Mono_DE(10v34) J=0.1175 (ref=302,q=202, hm_fp=['SPP1', 'FN1'])
+  [s=20261207 M2_TechCond mean_pool rot_on ] Mac% 29.79->15.26, Mono% 6.51->20.0 | Mac_DE(19v41) J=0.5863 (ref=5371,q=3685) | Mono_DE(10v34) J=0.0567 (ref=302,q=145, hm_fp=['SPP1', 'FN1'])
+
+[IPF MYELOID DOWNSTREAM COMPLETE] elapsed=826.8s

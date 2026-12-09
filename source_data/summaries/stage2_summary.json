@@ -1,0 +1,155 @@
+{
+  "Geneformer_V2_104M_HLCA": {
+    "bf16_acc": 0.9558,
+    "pred_dir": "NK_to_CD8 (-)",
+    "obs_dir": "CD8_to_NK (+)",
+    "dir_hit": false,
+    "overlap_thm1_vs_mag": 2,
+    "arms": {
+      "unprot": {
+        "cn_flip_pct": 3.1,
+        "c2n": 27,
+        "n2c": 6,
+        "kappa": 0.636,
+        "cn_margin_shift": 1.8646,
+        "all_flip_pct": 3.87,
+        "jsd": 0.000444
+      },
+      "theorem1": {
+        "cn_flip_pct": 3.57,
+        "c2n": 29,
+        "n2c": 9,
+        "kappa": 0.526,
+        "cn_margin_shift": 1.4076,
+        "all_flip_pct": 3.78,
+        "jsd": 0.000377
+      },
+      "mag_only": {
+        "cn_flip_pct": 3.2,
+        "c2n": 25,
+        "n2c": 9,
+        "kappa": 0.471,
+        "cn_margin_shift": 1.4094,
+        "all_flip_pct": 3.84,
+        "jsd": 0.000389
+      },
+      "rand_3s": {
+        "cn_flip_pct": 3.89,
+        "c2n": 34.0,
+        "n2c": 7.3333,
+        "kappa": 0.6487,
+        "cn_margin_shift": 1.8386,
+        "all_flip_pct": 3.9167,
+        "jsd": 0.0004
+      },
+      "bias_shift": {
+        "cn_flip_pct": 3.1,
+        "c2n": 26,
+        "n2c": 7,
+        "kappa": 0.576,
+        "cn_margin_shift": 1.6212,
+        "all_flip_pct": 4.59,
+        "jsd": 0.001386
+      }
+    }
+  },
+  "ESMC_300M_ProteinGym": {
+    "ENV_HV1BR_Haddox_2016": {
+      "pred_dir": "pos (+)",
+      "obs_dir": "pos (+)",
+      "dir_hit": true,
+      "overlap_thm1_vs_mag": 30,
+      "arms": {
+        "unprot": {
+          "flip_pct": 47.0,
+          "p01": 93,
+          "p10": 1,
+          "kappa": 0.979,
+          "logit_shift": 65.8513,
+          "coh_norm": 0.1153
+        },
+        "theorem1": {
+          "flip_pct": 45.5,
+          "p01": 87,
+          "p10": 4,
+          "kappa": 0.912,
+          "logit_shift": 39.9243,
+          "coh_norm": 0.11
+        },
+        "mag_only": {
+          "flip_pct": 47.5,
+          "p01": 88,
+          "p10": 7,
+          "kappa": 0.853,
+          "logit_shift": 41.964,
+          "coh_norm": 0.1097
+        },
+        "rand_3s": {
+          "flip_pct": 46.1667,
+          "p01": 92.0,
+          "p10": 0.3333,
+          "kappa": 0.9927,
+          "logit_shift": 67.0728,
+          "coh_norm": 0.116
+        },
+        "bias_shift": {
+          "flip_pct": 51.5,
+          "p01": 55,
+          "p10": 48,
+          "kappa": 0.068,
+          "logit_shift": 4.5276,
+          "coh_norm": 0.0039
+        }
+      }
+    },
+    "SC6A4_HUMAN_Young_2021": {
+      "pred_dir": "neg (-)",
+      "obs_dir": "neg (-)",
+      "dir_hit": true,
+      "overlap_thm1_vs_mag": 23,
+      "arms": {
+        "unprot": {
+          "flip_pct": 55.0,
+          "p01": 0,
+          "p10": 110,
+          "kappa": 1.0,
+          "logit_shift": -69.5231,
+          "coh_norm": 0.0806
+        },
+        "theorem1": {
+          "flip_pct": 55.0,
+          "p01": 0,
+          "p10": 110,
+          "kappa": 1.0,
+          "logit_shift": -64.5284,
+          "coh_norm": 0.0665
+        },
+        "mag_only": {
+          "flip_pct": 55.0,
+          "p01": 0,
+          "p10": 110,
+          "kappa": 1.0,
+          "logit_shift": -65.2447,
+          "coh_norm": 0.0664
+        },
+        "rand_3s": {
+          "flip_pct": 55.0,
+          "p01": 0.3333,
+          "p10": 109.6667,
+          "kappa": 0.994,
+          "logit_shift": -71.3642,
+          "coh_norm": 0.0804
+        },
+        "bias_shift": {
+          "flip_pct": 48.0,
+          "p01": 46,
+          "p10": 50,
+          "kappa": 0.042,
+          "logit_shift": 1.6528,
+          "coh_norm": 0.004
+        }
+      }
+    }
+  },
+  "elapsed_sec": 542.0
+}

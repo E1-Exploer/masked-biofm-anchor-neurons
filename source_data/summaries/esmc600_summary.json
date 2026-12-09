@@ -1,0 +1,259 @@
+{
+  "late_stats": [
+    {
+      "layer": 31,
+      "top1_ch": 1517,
+      "top1_abs": 72.66,
+      "cv": 0.0108,
+      "top1_over_mean": 224.1,
+      "cls_sel": 25.55
+    },
+    {
+      "layer": 32,
+      "top1_ch": 1646,
+      "top1_abs": 11.2,
+      "cv": 0.0077,
+      "top1_over_mean": 37.4,
+      "cls_sel": 10.25
+    },
+    {
+      "layer": 33,
+      "top1_ch": 625,
+      "top1_abs": 213.61,
+      "cv": 0.0038,
+      "top1_over_mean": 419.5,
+      "cls_sel": 212.96
+    },
+    {
+      "layer": 34,
+      "top1_ch": 2197,
+      "top1_abs": 28.14,
+      "cv": 0.0031,
+      "top1_over_mean": 45.2,
+      "cls_sel": 88.62
+    },
+    {
+      "layer": 35,
+      "top1_ch": 402,
+      "top1_abs": 2016.5,
+      "cv": 0.0052,
+      "top1_over_mean": 1026.6,
+      "cls_sel": 7531.98
+    },
+    {
+      "layer": 36,
+      "top1_ch": 806,
+      "top1_abs": 118.05,
+      "cv": 0.0042,
+      "top1_over_mean": 34.1,
+      "cls_sel": 5.61
+    }
+  ],
+  "assays": {
+    "MSH2_HUMAN_Jia_2020": {
+      "cls_unprot": {
+        "coh_norm": 0.0742,
+        "coh_ratio": 0.954,
+        "prob_drift": 0.0,
+        "flip_pct": 0.0
+      },
+      "cls_prot96": {
+        "coh_norm": 0.0648,
+        "coh_ratio": 0.9483,
+        "prob_drift": 0.0,
+        "flip_pct": 0.0
+      },
+      "cls_rand96": {
+        "coh_norm": 0.0733,
+        "coh_ratio": 0.9523,
+        "prob_drift": 0.0,
+        "flip_pct": 0.0
+      },
+      "cls_prob_red_pct": 100.0,
+      "cls_coh_red_pct": 12.67,
+      "cls_rand_coh_red_pct": 1.21,
+      "llr_unprot": {
+        "mean_shift": 0.9843,
+        "mae": 1.1668,
+        "spearman_ref": 0.3745,
+        "spearman_q": 0.3942,
+        "cutoff_miss": 33,
+        "cutoff_fp": 3,
+        "cutoff_kappa": 0.833
+      },
+      "llr_prot96": {
+        "mean_shift": 0.9852,
+        "mae": 1.1795,
+        "spearman_ref": 0.3745,
+        "spearman_q": 0.3917,
+        "cutoff_miss": 37,
+        "cutoff_fp": 2,
+        "cutoff_kappa": 0.897
+      },
+      "llr_rand96": {
+        "mean_shift": 1.0231,
+        "mae": 1.2229,
+        "spearman_ref": 0.3745,
+        "spearman_q": 0.3885,
+        "cutoff_miss": 38,
+        "cutoff_fp": 3,
+        "cutoff_kappa": 0.854
+      },
+      "llr_shift_red_pct": -0.09
+    },
+    "A4D664_9INFA_Soh_CCL141_2019": {
+      "cls_unprot": {
+        "coh_norm": 0.0556,
+        "coh_ratio": 0.9479,
+        "prob_drift": 0.0001,
+        "flip_pct": 0.0
+      },
+      "cls_prot96": {
+        "coh_norm": 0.033,
+        "coh_ratio": 0.8835,
+        "prob_drift": 0.0,
+        "flip_pct": 0.0
+      },
+      "cls_rand96": {
+        "coh_norm": 0.0557,
+        "coh_ratio": 0.9471,
+        "prob_drift": 0.0001,
+        "flip_pct": 0.0
+      },
+      "cls_prob_red_pct": 100.0,
+      "cls_coh_red_pct": 40.65,
+      "cls_rand_coh_red_pct": -0.18,
+      "llr_unprot": {
+        "mean_shift": 0.0184,
+        "mae": 0.1113,
+        "spearman_ref": -0.0723,
+        "spearman_q": -0.0634,
+        "cutoff_miss": 0,
+        "cutoff_fp": 0,
+        "cutoff_kappa": 0.0
+      },
+      "llr_prot96": {
+        "mean_shift": 0.0069,
+        "mae": 0.1128,
+        "spearman_ref": -0.0723,
+        "spearman_q": -0.0688,
+        "cutoff_miss": 0,
+        "cutoff_fp": 0,
+        "cutoff_kappa": 0.0
+      },
+      "llr_rand96": {
+        "mean_shift": 0.0113,
+        "mae": 0.1113,
+        "spearman_ref": -0.0723,
+        "spearman_q": -0.0662,
+        "cutoff_miss": 0,
+        "cutoff_fp": 0,
+        "cutoff_kappa": 0.0
+      },
+      "llr_shift_red_pct": 62.5
+    },
+    "HSP82_YEAST_Flynn_2019": {
+      "cls_unprot": {
+        "coh_norm": 0.0683,
+        "coh_ratio": 0.9485,
+        "prob_drift": 0.0007,
+        "flip_pct": 0.0
+      },
+      "cls_prot96": {
+        "coh_norm": 0.0485,
+        "coh_ratio": 0.9068,
+        "prob_drift": 0.0007,
+        "flip_pct": 0.0
+      },
+      "cls_rand96": {
+        "coh_norm": 0.068,
+        "coh_ratio": 0.9459,
+        "prob_drift": 0.0007,
+        "flip_pct": 0.0
+      },
+      "cls_prob_red_pct": 0.0,
+      "cls_coh_red_pct": 28.99,
+      "cls_rand_coh_red_pct": 0.44,
+      "llr_unprot": {
+        "mean_shift": 0.7468,
+        "mae": 1.0161,
+        "spearman_ref": 0.3803,
+        "spearman_q": 0.3538,
+        "cutoff_miss": 43,
+        "cutoff_fp": 4,
+        "cutoff_kappa": 0.83
+      },
+      "llr_prot96": {
+        "mean_shift": 0.7203,
+        "mae": 0.9767,
+        "spearman_ref": 0.3803,
+        "spearman_q": 0.3511,
+        "cutoff_miss": 41,
+        "cutoff_fp": 3,
+        "cutoff_kappa": 0.864
+      },
+      "llr_rand96": {
+        "mean_shift": 0.7658,
+        "mae": 1.0169,
+        "spearman_ref": 0.3803,
+        "spearman_q": 0.3513,
+        "cutoff_miss": 36,
+        "cutoff_fp": 4,
+        "cutoff_kappa": 0.8
+      },
+      "llr_shift_red_pct": 3.55
+    },
+    "ADRB2_HUMAN_Jones_2020": {
+      "cls_unprot": {
+        "coh_norm": 0.064,
+        "coh_ratio": 0.9433,
+        "prob_drift": 0.0007,
+        "flip_pct": 0.0
+      },
+      "cls_prot96": {
+        "coh_norm": 0.0466,
+        "coh_ratio": 0.9102,
+        "prob_drift": 0.0013,
+        "flip_pct": 0.0
+      },
+      "cls_rand96": {
+        "coh_norm": 0.0633,
+        "coh_ratio": 0.9421,
+        "prob_drift": 0.0006,
+        "flip_pct": 0.0
+      },
+      "cls_prob_red_pct": -85.71,
+      "cls_coh_red_pct": 27.19,
+      "cls_rand_coh_red_pct": 1.09,
+      "llr_unprot": {
+        "mean_shift": 1.0554,
+        "mae": 1.251,
+        "spearman_ref": 0.5707,
+        "spearman_q": 0.5685,
+        "cutoff_miss": 45,
+        "cutoff_fp": 1,
+        "cutoff_kappa": 0.957
+      },
+      "llr_prot96": {
+        "mean_shift": 1.0226,
+        "mae": 1.2598,
+        "spearman_ref": 0.5707,
+        "spearman_q": 0.5705,
+        "cutoff_miss": 46,
+        "cutoff_fp": 1,
+        "cutoff_kappa": 0.957
+      },
+      "llr_rand96": {
+        "mean_shift": 0.9921,
+        "mae": 1.2211,
+        "spearman_ref": 0.5707,
+        "spearman_q": 0.5624,
+        "cutoff_miss": 38,
+        "cutoff_fp": 2,
+        "cutoff_kappa": 0.9
+      },
+      "llr_shift_red_pct": 3.11
+    }
+  },
+  "elapsed_sec": 233.8
+}

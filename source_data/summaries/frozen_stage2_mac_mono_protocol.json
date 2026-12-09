@@ -1,0 +1,52 @@
+{
+  "seed": 20261205,
+  "model": "Geneformer-V2-104M",
+  "target_boundary": "Macrophage <-> Monocyte (positive = toward Monocyte)",
+  "K_budget": 12,
+  "late_layers_0idx": [
+    9,
+    10,
+    11
+  ],
+  "predicted_late_shift_sum": 1.9856,
+  "predicted_direction": "Mac_to_Mono (+)",
+  "theorem1_channels": {
+    "11": [
+      820,
+      1389,
+      1491,
+      492,
+      2116,
+      526,
+      1840,
+      2915,
+      2550,
+      1366,
+      881
+    ],
+    "10": [
+      1310
+    ]
+  },
+  "magnitude_only_channels": {
+    "11": [
+      2550,
+      492,
+      1148,
+      2056,
+      1212,
+      635,
+      3053,
+      370,
+      576,
+      583
+    ],
+    "9": [
+      2811
+    ],
+    "10": [
+      1310
+    ]
+  },
+  "channel_overlap_thm1_vs_mag": 3
+}

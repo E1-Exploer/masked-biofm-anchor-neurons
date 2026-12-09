@@ -13,10 +13,11 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-SCRATCH = Path(r"C:\Users\pc\.gemini\antigravity\brain\302fd59b-9c8d-4f8b-af61-7539f8335ed0\scratch")
-ARTIFACT_DIR = Path(r"C:\Users\pc\.gemini\antigravity\brain\302fd59b-9c8d-4f8b-af61-7539f8335ed0")
-MATH_DIR = Path(r"c:\Users\pc\Desktop\改稿\第二篇_晚层超级神经元\数学工作_锚点通道")
-RAW = SCRATCH / "server_raw"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+SOURCE = REPO_ROOT / "source_data"
+VERIF = REPO_ROOT / "verification" / "v3_empirical_inputs"
+OUT_DIR = REPO_ROOT / "outputs" / "figures"
+OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 PALETTE = {
     "V0_StdPreLN": "#333333",
@@ -41,22 +42,15 @@ SHORT = {
 
 
 def load_r2_all():
-    df6 = pd.read_csv(RAW / "anchor_evol_150k_12000s_v6" / "pilot_metrics.csv")
-    tr6 = pd.read_csv(RAW / "anchor_evol_150k_12000s" / "pilot_trajectory.csv")
-    tr_v6 = pd.read_csv(RAW / "anchor_evol_150k_12000s_v6" / "pilot_trajectory.csv")
-    tr_all = pd.concat([tr6, tr_v6[tr_v6.variant == "V6_PairedThinning"]], ignore_index=True)
-    v7_dir = RAW / "anchor_evol_150k_12000s_v7"
-    if (v7_dir / "pilot_metrics.csv").exists():
-        df7 = pd.read_csv(v7_dir / "pilot_metrics.csv")
-        df6 = pd.concat([df6[df6.variant != "V7_VarPreservedDeconf"], df7], ignore_index=True)
-    if (v7_dir / "pilot_trajectory.csv").exists():
-        tr7 = pd.read_csv(v7_dir / "pilot_trajectory.csv")
-        tr_all = pd.concat([tr_all[tr_all.variant != "V7_VarPreservedDeconf"], tr7], ignore_index=True)
-    return df6, tr_all
+    df6 = pd.read_csv(SOURCE / "pilot_metrics_150k_V0_V6.csv")
+    df7 = pd.read_csv(SOURCE / "pilot_metrics_150k_V7.csv")
+    df_m = pd.concat([df6[df6.variant != "V7_VarPreservedDeconf"], df7], ignore_index=True)
+    tr_all = pd.read_csv(SOURCE / "pilot_trajectory_150k_10milestones.csv")
+    return df_m, tr_all
 
 
 def compute_297_stats():
-    arch = json.loads((MATH_DIR / "ref_unified_table2_297donors_summary.json").read_bytes())
+    arch = json.loads((VERIF / "unified_table2_297donors_summary.json").read_bytes())
     table = pd.DataFrame(arch["canonical_donor_table"]).set_index("donor_id")
     center = lambda a: (a - a.groupby(table.study).transform("mean")).to_numpy(dtype=float)
     h, d = center(table.is_ipf), center(table.seq_len)
@@ -66,7 +60,7 @@ def compute_297_stats():
     r = D - c * H
     r_u = r / np.linalg.norm(r)
     factor = np.sqrt(n) * abs(c) / (np.linalg.norm(h) * (r @ r))
-    d297 = RAW / "donor297_subspace_matrices"
+    d297 = VERIF / "donor297_subspace_matrices"
 
     entries = [("Geneformer (4ch)", table[["L16_2969", "L17_1785", "L17_1326", "L17_2415"]])]
     if (d297 / "scgpt_297donors_2peaks.csv").exists():
@@ -111,7 +105,7 @@ def compute_297_stats():
 
 
 def compute_const_e_all_r2():
-    d297 = RAW / "donor297_subspace_matrices"
+    d297 = VERIF / "donor297_subspace_matrices"
     mapping = [
         ("V0_StdPreLN", "r2_150k_V0_StdPreLN"),
         ("V1_VocabPrior", "r2_150k_V1_VocabPrior"),
@@ -182,7 +176,7 @@ def main():
     ax.axhline(0, color="#888888", lw=0.8, ls="--")
     ax.set_xlabel("Pretraining optimizer steps")
     ax.set_ylabel(r"Masked loss contrast $T_{\mathrm{low}-\mathrm{high}}$ ($10^{-3}$ nats)")
-    ax.set_title("b  Decoder bypass eliminates L6 frequency burden", loc="left", fontweight="bold")
+    ax.set_title("b  Decoder bypass eliminates global-peak frequency burden", loc="left", fontweight="bold")
     ax.legend(frameon=False, loc="upper left")
 
     # Panel c: Theorem-8 LayerNorm Constant-Offset Collapse vs 4-bit NVFP4 Flips
@@ -253,8 +247,8 @@ def main():
 
     # Panel f: 500k Multi-Seed Summary (if available) or L6 Isolation vs Clinical LOSO Survivors
     ax = axes[1, 2]
-    s500_dirs = sorted(RAW.glob("anchor_500k_*"))
-    s500_frames = [pd.read_csv(d / "pilot_metrics.csv") for d in s500_dirs if (d / "pilot_metrics.csv").exists()]
+    s500_files = sorted(SOURCE.glob("pilot_metrics_501k_s*.csv"))
+    s500_frames = [pd.read_csv(f) for f in s500_files]
     if s500_frames:
         df500 = pd.concat(s500_frames, ignore_index=True)
         df500 = df500[df500.quant_mode == "nvfp4_rot_off"]
@@ -292,16 +286,13 @@ def main():
         ax.set_title("f  L6 isolation & 297-donor IPF confounding ([CLS])", loc="left", fontweight="bold")
         ax.legend(frameon=False, loc="upper right")
 
-    out_pdf = MATH_DIR / "anchor_evolution_and_elimination_validation.pdf"
-    out_png = MATH_DIR / "anchor_evolution_and_elimination_validation.png"
-    art_png = ARTIFACT_DIR / "anchor_evolution_and_elimination_validation.png"
+    out_pdf = OUT_DIR / "Fig6_anchor_evolution_and_elimination.pdf"
+    out_png = OUT_DIR / "Fig6_anchor_evolution_and_elimination.png"
     fig.savefig(out_pdf, bbox_inches="tight")
     fig.savefig(out_png, dpi=300, bbox_inches="tight")
-    fig.savefig(art_png, dpi=300, bbox_inches="tight")
     plt.close(fig)
     print(f"[SAVED FIGURE] {out_pdf}")
-    print(f"[SAVED FIGURE] {art_png}")
-
+    
 
 if __name__ == "__main__":
     main()
