@@ -1,0 +1,326 @@
+{
+  "scan_12layers": [
+    {
+      "layer": 1,
+      "top1_ch": 25,
+      "top1_abs": 0.2359,
+      "top1_mu": 0.2359,
+      "top1_cv": 0.3729,
+      "top1_over_mean": 110.29,
+      "top1_over_top2": 1.17,
+      "cls_selectivity": 44.64,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 2,
+      "top1_ch": 2,
+      "top1_abs": 0.3834,
+      "top1_mu": 0.3834,
+      "top1_cv": 0.6394,
+      "top1_over_mean": 93.71,
+      "top1_over_top2": 1.35,
+      "cls_selectivity": 19.5,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 3,
+      "top1_ch": 70,
+      "top1_abs": 0.5295,
+      "top1_mu": 0.5295,
+      "top1_cv": 0.5695,
+      "top1_over_mean": 69.98,
+      "top1_over_top2": 1.31,
+      "cls_selectivity": 34.02,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 4,
+      "top1_ch": 381,
+      "top1_abs": 1.008,
+      "top1_mu": 1.008,
+      "top1_cv": 0.2144,
+      "top1_over_mean": 89.23,
+      "top1_over_top2": 1.75,
+      "cls_selectivity": 17.2,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 5,
+      "top1_ch": 342,
+      "top1_abs": 0.7662,
+      "top1_mu": 0.7662,
+      "top1_cv": 0.4142,
+      "top1_over_mean": 101.44,
+      "top1_over_top2": 1.56,
+      "cls_selectivity": 45.83,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 6,
+      "top1_ch": 441,
+      "top1_abs": 0.6139,
+      "top1_mu": 0.6139,
+      "top1_cv": 0.6918,
+      "top1_over_mean": 141.06,
+      "top1_over_top2": 2.77,
+      "cls_selectivity": 28.92,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 7,
+      "top1_ch": 8,
+      "top1_abs": 0.5794,
+      "top1_mu": 0.5794,
+      "top1_cv": 1.1036,
+      "top1_over_mean": 71.51,
+      "top1_over_top2": 1.81,
+      "cls_selectivity": 1.86,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 8,
+      "top1_ch": 28,
+      "top1_abs": 0.2983,
+      "top1_mu": 0.2983,
+      "top1_cv": 1.5024,
+      "top1_over_mean": 59.29,
+      "top1_over_top2": 1.76,
+      "cls_selectivity": 2.28,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 9,
+      "top1_ch": 507,
+      "top1_abs": 0.556,
+      "top1_mu": 0.556,
+      "top1_cv": 1.0463,
+      "top1_over_mean": 66.39,
+      "top1_over_top2": 2.45,
+      "cls_selectivity": 1.15,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 10,
+      "top1_ch": 456,
+      "top1_abs": 0.5757,
+      "top1_mu": 0.5757,
+      "top1_cv": 0.5819,
+      "top1_over_mean": 40.26,
+      "top1_over_top2": 1.4,
+      "cls_selectivity": 24.16,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 11,
+      "top1_ch": 180,
+      "top1_abs": 1.1245,
+      "top1_mu": 1.1245,
+      "top1_cv": 0.7354,
+      "top1_over_mean": 37.05,
+      "top1_over_top2": 1.74,
+      "cls_selectivity": 4.65,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    },
+    {
+      "layer": 12,
+      "top1_ch": 497,
+      "top1_abs": 0.4207,
+      "top1_mu": 0.4207,
+      "top1_cv": 0.372,
+      "top1_over_mean": 23.16,
+      "top1_over_top2": 1.09,
+      "cls_selectivity": 4.12,
+      "min_cv_ch": 0,
+      "min_cv": 0.0,
+      "min_cv_abs": 0.0
+    }
+  ],
+  "deconfounding_52ipf": {
+    "L11_180": {
+      "layer": 11,
+      "ch": 180,
+      "univ_p": 8.573966624680907e-06,
+      "rho_seq": -0.0505,
+      "no_study_beta": 0.4259,
+      "no_study_p": 0.002099537545419645,
+      "no_study_r2": 0.5944,
+      "with_study_beta": -0.0695,
+      "with_study_ci": [
+        -0.3058,
+        0.1668
+      ],
+      "with_study_p": 0.5629712902590668,
+      "with_study_r2": 0.7713,
+      "loso_pass": "1/4"
+    },
+    "L11_mincv_0": {
+      "layer": 11,
+      "ch": 0,
+      "univ_p": NaN,
+      "rho_seq": NaN,
+      "no_study_beta": 0.0,
+      "no_study_p": NaN,
+      "no_study_r2": NaN,
+      "with_study_beta": 0.0,
+      "with_study_ci": [
+        0.0,
+        0.0
+      ],
+      "with_study_p": NaN,
+      "with_study_r2": NaN,
+      "loso_pass": "0/4"
+    },
+    "L12_497": {
+      "layer": 12,
+      "ch": 497,
+      "univ_p": 2.1504846514641685e-11,
+      "rho_seq": -0.5714,
+      "no_study_beta": -0.4195,
+      "no_study_p": 0.002643444854835625,
+      "no_study_r2": 0.5879,
+      "with_study_beta": 0.087,
+      "with_study_ci": [
+        -0.123,
+        0.297
+      ],
+      "with_study_p": 0.4154467680117056,
+      "with_study_r2": 0.8193,
+      "loso_pass": "0/4"
+    }
+  },
+  "causal_decoding": {
+    "L11_#180": {
+      "rho_lung_prev": 0.0533,
+      "p_lung_prev": 0.00016225159255872732,
+      "ribo_med": 0.0166,
+      "rest_med": 0.0181,
+      "ribo_mwu_p": 0.670091986656189,
+      "top10_suppressed": [
+        [
+          "EPCAM",
+          -0.9152,
+          0.215
+        ],
+        [
+          "CALM2",
+          -0.6733,
+          0.562
+        ],
+        [
+          "EPS8",
+          -0.6714,
+          0.22
+        ],
+        [
+          "GLIPR1",
+          -0.6592,
+          0.181
+        ],
+        [
+          "CD36",
+          -0.6587,
+          0.161
+        ],
+        [
+          "MET",
+          -0.5713,
+          0.139
+        ],
+        [
+          "MGST1",
+          -0.5674,
+          0.427
+        ],
+        [
+          "DGKI",
+          -0.5562,
+          0.141
+        ],
+        [
+          "PRDX3",
+          -0.5552,
+          0.375
+        ],
+        [
+          "PLEKHA5",
+          -0.54,
+          0.206
+        ]
+      ],
+      "top10_boosted": [
+        [
+          "BASP1",
+          1.0566,
+          0.208
+        ],
+        [
+          "IL7R",
+          0.853,
+          0.175
+        ],
+        [
+          "MT2A",
+          0.7842,
+          0.567
+        ],
+        [
+          "VIM",
+          0.7676,
+          0.565
+        ],
+        [
+          "PSCA",
+          0.7375,
+          0.15
+        ],
+        [
+          "S100P",
+          0.6633,
+          0.21
+        ],
+        [
+          "HPGD",
+          0.6611,
+          0.198
+        ],
+        [
+          "CD81",
+          0.635,
+          0.484
+        ],
+        [
+          "HLA-E",
+          0.6343,
+          0.682
+        ],
+        [
+          "CKB",
+          0.6301,
+          0.193
+        ]
+      ]
+    }
+  }
+}

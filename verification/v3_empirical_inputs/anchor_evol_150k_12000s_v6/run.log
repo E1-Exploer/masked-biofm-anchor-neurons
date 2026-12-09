@@ -1,0 +1,66 @@
+Reused /dev/shm/anchor_pilot_cache/hlca_seed20261205_n150000.npz
+Reusing saved checkpoint for V0_StdPreLN: /cloud/cloud-ssd1/paper2_cross_model_validation/results/anchor_evol_150k_12000s/ckpt_V0_StdPreLN.pt
+V0_StdPreLN validation MLM 4.0526
+Reusing saved checkpoint for V1_VocabPrior: /cloud/cloud-ssd1/paper2_cross_model_validation/results/anchor_evol_150k_12000s/ckpt_V1_VocabPrior.pt
+V1_VocabPrior validation MLM 4.1759
+Reusing saved checkpoint for V2_LogitDepthBypass: /cloud/cloud-ssd1/paper2_cross_model_validation/results/anchor_evol_150k_12000s/ckpt_V2_LogitDepthBypass.pt
+V2_LogitDepthBypass validation MLM 4.1582
+Reusing saved checkpoint for V3_MidFFNCap: /cloud/cloud-ssd1/paper2_cross_model_validation/results/anchor_evol_150k_12000s/ckpt_V3_MidFFNCap.pt
+V3_MidFFNCap validation MLM 4.0712
+Reusing saved checkpoint for V4_BypassPlusCap: /cloud/cloud-ssd1/paper2_cross_model_validation/results/anchor_evol_150k_12000s/ckpt_V4_BypassPlusCap.pt
+V4_BypassPlusCap validation MLM 4.0734
+Reusing saved checkpoint for V5_AnchorFree: /cloud/cloud-ssd1/paper2_cross_model_validation/results/anchor_evol_150k_12000s/ckpt_V5_AnchorFree.pt
+V5_AnchorFree validation MLM 4.1226
+Training V6_PairedThinning
+  [TRAJ V6_PairedThinning @100] val=9.1281 clsAcc=0.6790909090909091 meanAcc=0.6581818181818182 L6_abs=3.20 iso=4.68 T_L-H=5.265452594948068e-05 depthR2(cls/mean)=0.479/0.454
+  [TRAJ V6_PairedThinning @250] val=9.1043 clsAcc=0.6863636363636364 meanAcc=0.71 L6_abs=3.43 iso=5.03 T_L-H=0.00012227667649488476 depthR2(cls/mean)=0.517/0.536
+  [TRAJ V6_PairedThinning @500] val=8.6572 clsAcc=0.8263636363636364 meanAcc=0.8318181818181818 L6_abs=3.89 iso=8.66 T_L-H=-0.0008155120740389919 depthR2(cls/mean)=0.887/0.891
+V6_PairedThinning  500/12000  MLM 8.6807  orth 0.0029  0.327 s/step
+  [TRAJ V6_PairedThinning @1000] val=7.2954 clsAcc=0.8618181818181818 meanAcc=0.8709090909090909 L6_abs=3.89 iso=11.01 T_L-H=-0.004171970351141958 depthR2(cls/mean)=0.947/0.949
+V6_PairedThinning  1000/12000  MLM 7.3703  orth 0.0031  0.266 s/step
+V6_PairedThinning  1500/12000  MLM 6.4934  orth 0.0019  0.232 s/step
+  [TRAJ V6_PairedThinning @2000] val=5.6580 clsAcc=0.9190909090909091 meanAcc=0.9163636363636364 L6_abs=3.97 iso=12.06 T_L-H=0.00036233793520466074 depthR2(cls/mean)=0.970/0.974
+V6_PairedThinning  2000/12000  MLM 5.6030  orth 0.0020  0.226 s/step
+V6_PairedThinning  2500/12000  MLM 5.1456  orth 0.0010  0.214 s/step
+V6_PairedThinning  3000/12000  MLM 4.7662  orth 0.0011  0.206 s/step
+V6_PairedThinning  3500/12000  MLM 4.6054  orth 0.0008  0.200 s/step
+  [TRAJ V6_PairedThinning @4000] val=4.5292 clsAcc=0.9163636363636364 meanAcc=0.9309090909090909 L6_abs=4.00 iso=16.95 T_L-H=0.0005044724395899709 depthR2(cls/mean)=0.972/0.975
+V6_PairedThinning  4000/12000  MLM 4.5118  orth 0.0006  0.200 s/step
+[W1208 19:30:38.838247560 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 811597824 bytes (free: 509280256, total: 33670758400).
+V6_PairedThinning  4500/12000  MLM 4.4865  orth 0.0004  0.197 s/step
+V6_PairedThinning  5000/12000  MLM 4.3489  orth 0.0005  0.193 s/step
+V6_PairedThinning  5500/12000  MLM 4.2830  orth 0.0003  0.191 s/step
+V6_PairedThinning  6000/12000  MLM 4.3364  orth 0.0003  0.189 s/step
+V6_PairedThinning  6500/12000  MLM 4.2025  orth 0.0002  0.187 s/step
+  [TRAJ V6_PairedThinning @7000] val=4.2278 clsAcc=0.9227272727272727 meanAcc=0.9381818181818182 L6_abs=4.00 iso=17.41 T_L-H=-0.00015807030652159663 depthR2(cls/mean)=0.970/0.978
+V6_PairedThinning  7000/12000  MLM 4.1823  orth 0.0003  0.188 s/step
+V6_PairedThinning  7500/12000  MLM 4.2738  orth 0.0002  0.187 s/step
+V6_PairedThinning  8000/12000  MLM 4.2394  orth 0.0002  0.185 s/step
+V6_PairedThinning  8500/12000  MLM 4.2358  orth 0.0002  0.184 s/step
+V6_PairedThinning  9000/12000  MLM 4.2126  orth 0.0002  0.183 s/step
+V6_PairedThinning  9500/12000  MLM 4.1437  orth 0.0002  0.182 s/step
+  [TRAJ V6_PairedThinning @10000] val=4.1104 clsAcc=0.9209090909090909 meanAcc=0.9336363636363636 L6_abs=4.00 iso=16.71 T_L-H=0.00040153346085175485 depthR2(cls/mean)=0.974/0.978
+V6_PairedThinning  10000/12000  MLM 4.1283  orth 0.0002  0.183 s/step
+V6_PairedThinning  10500/12000  MLM 4.0060  orth 0.0001  0.182 s/step
+V6_PairedThinning  11000/12000  MLM 4.0539  orth 0.0002  0.182 s/step
+V6_PairedThinning  11500/12000  MLM 4.1295  orth 0.0002  0.181 s/step
+  [TRAJ V6_PairedThinning @12000] val=4.0789 clsAcc=0.9218181818181819 meanAcc=0.9354545454545454 L6_abs=4.00 iso=16.50 T_L-H=0.0005418702774887169 depthR2(cls/mean)=0.975/0.976
+V6_PairedThinning  12000/12000  MLM 4.1648  orth 0.0001  0.182 s/step
+V6_PairedThinning validation MLM 4.0789
+
+NVFP4 rotation off (full results in JSON and CSV)
+            variant readout  val_loss_mlm  bf16_acc  depth_r2_raw  within_class_depth_r2_raw  thin_embed_cos  thin_pred_agree  l6_top1_abs  l6_iso  coh_ratio  ols_survivors  loso_survivors
+        V0_StdPreLN     cls        4.0526    0.9436        0.9557                     0.9505          0.3712           0.9227       0.7956 13.1650     0.1781              6               5
+        V0_StdPreLN    mean        4.0526    0.9569        0.9887                     0.9873          0.9147           0.9355       0.9197 16.5982     0.4618              3               2
+      V1_VocabPrior     cls        4.1759    0.9542        0.9663                     0.9623          0.9108           0.9318       1.9367 12.8477     0.3445              7               7
+      V1_VocabPrior    mean        4.1759    0.9528        0.9886                     0.9873          0.9117           0.9100       2.8338 31.8961     0.5132              4               4
+V2_LogitDepthBypass     cls        4.1582    0.9363        0.9306                     0.9241          0.5113           0.8927       1.3538 19.2065     0.0981              5               5
+V2_LogitDepthBypass    mean        4.1582    0.9511        0.9876                     0.9860          0.9042           0.9255       1.5448 22.8543     0.4834              4               4
+       V3_MidFFNCap     cls        4.0712    0.9230        0.9253                     0.9172          0.2293           0.8745       3.1905 18.7971     0.1409              3               3
+       V3_MidFFNCap    mean        4.0712    0.9535        0.9880                     0.9865          0.9093           0.9073       3.4915 33.1648     0.4782              4               2
+   V4_BypassPlusCap     cls        4.0734    0.9407        0.9543                     0.9490          0.7323           0.9100       3.6186 12.0459     0.2345              1               1
+   V4_BypassPlusCap    mean        4.0734    0.9514        0.9872                     0.9856          0.8921           0.9036       3.1897 28.4463     0.4433              6               5
+      V5_AnchorFree     cls        4.1226    0.6918        0.1969                     0.2585          0.8719           0.7591       2.8534  4.3541     0.5342              0               0
+      V5_AnchorFree    mean        4.1226    0.7882        0.1219                     0.2778          0.8764           0.8491       2.8675  4.3676     0.5883              0               0
+  V6_PairedThinning     cls        4.0789    0.9383        0.9806                     0.9783          0.9997           0.8836       3.9996 16.4963     0.7882              9               8
+  V6_PairedThinning    mean        4.0789    0.9466        0.9844                     0.9826          0.9994           0.8436       3.9995 16.7861     0.9400              5               4

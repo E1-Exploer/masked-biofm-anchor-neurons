@@ -1,0 +1,105 @@
+Tokenizing 40,000 donor-filtered lung cells
+Training V0_StdPreLN
+V0_StdPreLN  500/3500  MLM 9.3294  0.041 s/step
+V0_StdPreLN  1000/3500  MLM 9.1731  0.040 s/step
+V0_StdPreLN  1500/3500  MLM 9.1303  0.040 s/step
+V0_StdPreLN  2000/3500  MLM 9.0630  0.040 s/step
+V0_StdPreLN  2500/3500  MLM 9.0757  0.040 s/step
+V0_StdPreLN  3000/3500  MLM 9.0875  0.040 s/step
+V0_StdPreLN  3500/3500  MLM 9.0090  0.040 s/step
+V0_StdPreLN validation MLM 9.0777
+Training V1_VocabPrior
+V1_VocabPrior  500/3500  MLM 9.3283  0.041 s/step
+V1_VocabPrior  1000/3500  MLM 9.1821  0.041 s/step
+V1_VocabPrior  1500/3500  MLM 9.1380  0.041 s/step
+V1_VocabPrior  2000/3500  MLM 9.0643  0.041 s/step
+V1_VocabPrior  2500/3500  MLM 9.0753  0.041 s/step
+V1_VocabPrior  3000/3500  MLM 9.0943  0.041 s/step
+V1_VocabPrior  3500/3500  MLM 9.0092  0.041 s/step
+V1_VocabPrior validation MLM 9.0811
+Training V2_LogitDepthBypass
+V2_LogitDepthBypass  500/3500  MLM 9.2917  0.042 s/step
+V2_LogitDepthBypass  1000/3500  MLM 9.1376  0.042 s/step
+V2_LogitDepthBypass  1500/3500  MLM 9.0759  0.042 s/step
+V2_LogitDepthBypass  2000/3500  MLM 8.9867  0.042 s/step
+V2_LogitDepthBypass  2500/3500  MLM 8.9803  0.042 s/step
+V2_LogitDepthBypass  3000/3500  MLM 9.0258  0.042 s/step
+V2_LogitDepthBypass  3500/3500  MLM 8.9468  0.043 s/step
+V2_LogitDepthBypass validation MLM 9.0070
+Training V3_MidFFNCap
+V3_MidFFNCap  500/3500  MLM 9.3098  0.083 s/step
+V3_MidFFNCap  1000/3500  MLM 9.1783  0.083 s/step
+V3_MidFFNCap  1500/3500  MLM 9.1284  0.083 s/step
+V3_MidFFNCap  2000/3500  MLM 9.0551  0.083 s/step
+V3_MidFFNCap  2500/3500  MLM 9.0712  0.083 s/step
+V3_MidFFNCap  3000/3500  MLM 9.0914  0.083 s/step
+V3_MidFFNCap  3500/3500  MLM 9.0064  0.083 s/step
+/root/.codar-users/de1f14aca47b3adf9a6f1ca16237ddbd7a542a93403dcdd562b2c59f0bce43c4/projects/project-41a19693/.venv_bio/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/root/.codar-users/de1f14aca47b3adf9a6f1ca16237ddbd7a542a93403dcdd562b2c59f0bce43c4/projects/project-41a19693/.venv_bio/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:227: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.047612792301152e-08.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+/root/.codar-users/de1f14aca47b3adf9a6f1ca16237ddbd7a542a93403dcdd562b2c59f0bce43c4/projects/project-41a19693/.venv_bio/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:227: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 9.047612792301152e-08.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+V3_MidFFNCap validation MLM 9.0734
+Training V4_BypassPlusCap
+V4_BypassPlusCap  500/3500  MLM 9.3063  0.086 s/step
+V4_BypassPlusCap  1000/3500  MLM 9.1376  0.086 s/step
+V4_BypassPlusCap  1500/3500  MLM 9.0740  0.086 s/step
+V4_BypassPlusCap  2000/3500  MLM 8.9867  0.086 s/step
+V4_BypassPlusCap  2500/3500  MLM 8.9797  0.086 s/step
+V4_BypassPlusCap  3000/3500  MLM 9.0254  0.086 s/step
+V4_BypassPlusCap  3500/3500  MLM 8.9461  0.086 s/step
+/root/.codar-users/de1f14aca47b3adf9a6f1ca16237ddbd7a542a93403dcdd562b2c59f0bce43c4/projects/project-41a19693/.venv_bio/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/root/.codar-users/de1f14aca47b3adf9a6f1ca16237ddbd7a542a93403dcdd562b2c59f0bce43c4/projects/project-41a19693/.venv_bio/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:227: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.134875162733806e-07.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+/root/.codar-users/de1f14aca47b3adf9a6f1ca16237ddbd7a542a93403dcdd562b2c59f0bce43c4/projects/project-41a19693/.venv_bio/lib/python3.12/site-packages/sklearn/linear_model/_ridge.py:227: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 1.134875162733806e-07.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+V4_BypassPlusCap validation MLM 9.0052
+Training V5_AnchorFree
+V5_AnchorFree  500/3500  MLM 9.3052  0.086 s/step
+V5_AnchorFree  1000/3500  MLM 9.1388  0.087 s/step
+V5_AnchorFree  1500/3500  MLM 9.0755  0.087 s/step
+V5_AnchorFree  2000/3500  MLM 8.9873  0.087 s/step
+V5_AnchorFree  2500/3500  MLM 8.9793  0.087 s/step
+V5_AnchorFree  3000/3500  MLM 9.0264  0.087 s/step
+V5_AnchorFree  3500/3500  MLM 8.9448  0.087 s/step
+/root/.codar-users/de1f14aca47b3adf9a6f1ca16237ddbd7a542a93403dcdd562b2c59f0bce43c4/projects/project-41a19693/.venv_bio/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 1000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=1000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+V5_AnchorFree validation MLM 9.0050
+
+NVFP4 rotation off (full results in JSON and CSV)
+            variant readout  val_loss_mlm  val_loss_zero_depth  bf16_acc  bf16_cd8_nk_auc  depth_r2_raw  l6_top1_abs  coh_ratio  ols_survivors  loso_survivors
+        V0_StdPreLN     cls        9.0777                  NaN    0.5854           0.5395        0.4298      11.1934     0.9132              6               6
+        V0_StdPreLN    mean        9.0777                  NaN    0.7552           0.6632        0.4952      11.1961     0.9008              6               4
+      V1_VocabPrior     cls        9.0811                  NaN    0.6120           0.5619        0.4926      10.9973     0.9325              2               2
+      V1_VocabPrior    mean        9.0811                  NaN    0.7772           0.6957        0.5371      10.9898     0.9113              0               0
+V2_LogitDepthBypass     cls        9.0070               9.1565    0.6600           0.5857        0.5121      11.0533     0.9602              5               5
+V2_LogitDepthBypass    mean        9.0070               9.1565    0.8421           0.7772        0.6134      11.0579     0.9797              1               0
+       V3_MidFFNCap     cls        9.0734                  NaN    0.4886           0.5644        0.2653       2.5318     0.4606              0               0
+       V3_MidFFNCap    mean        9.0734                  NaN    0.7285           0.6571        0.5129       2.9542     0.8397              0               0
+   V4_BypassPlusCap     cls        9.0052               9.1517    0.5632           0.5367        0.4298       2.8625     0.6915              0               0
+   V4_BypassPlusCap    mean        9.0052               9.1517    0.5841           0.5842        0.5037       2.1301     0.3612              0               0
+      V5_AnchorFree     cls        9.0050               9.1515    0.5193           0.5339        0.4224       2.8973     0.8778              0               0
+      V5_AnchorFree    mean        9.0050               9.1515    0.6902           0.6724        0.5643       2.9093     0.7188              3               2

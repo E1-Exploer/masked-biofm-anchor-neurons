@@ -1,0 +1,226 @@
+Tokenizing 150,000 donor-filtered lung cells
+Training V0_StdPreLN
+  [TRAJ V0_StdPreLN @100] val=9.5401 clsAcc=0.71 meanAcc=0.6963636363636364 L6_abs=0.81 iso=6.03 T_L-H=-0.0004658132696882783 depthR2(cls/mean)=0.549/0.558
+  [TRAJ V0_StdPreLN @250] val=9.1391 clsAcc=0.6927272727272727 meanAcc=0.7081818181818181 L6_abs=0.94 iso=6.31 T_L-H=-0.00028930192010839735 depthR2(cls/mean)=0.595/0.619
+  [TRAJ V0_StdPreLN @500] val=9.0025 clsAcc=0.6509090909090909 meanAcc=0.649090909090909 L6_abs=0.86 iso=7.05 T_L-H=-0.0011499628111578868 depthR2(cls/mean)=0.639/0.657
+V0_StdPreLN  500/12000  MLM 9.0124  orth 0.0000  0.402 s/step
+  [TRAJ V0_StdPreLN @1000] val=7.4986 clsAcc=0.8363636363636363 meanAcc=0.8790909090909091 L6_abs=0.74 iso=7.45 T_L-H=0.008927222032891338 depthR2(cls/mean)=0.949/0.957
+V0_StdPreLN  1000/12000  MLM 7.5041  orth 0.0000  0.246 s/step
+V0_StdPreLN  1500/12000  MLM 6.4119  orth 0.0000  0.177 s/step
+  [TRAJ V0_StdPreLN @2000] val=5.5971 clsAcc=0.8881818181818182 meanAcc=0.9127272727272727 L6_abs=0.89 iso=6.47 T_L-H=0.0009496870565703377 depthR2(cls/mean)=0.957/0.977
+V0_StdPreLN  2000/12000  MLM 5.5452  orth 0.0000  0.154 s/step
+V0_StdPreLN  2500/12000  MLM 5.1154  orth 0.0000  0.131 s/step
+V0_StdPreLN  3000/12000  MLM 4.7592  orth 0.0000  0.116 s/step
+V0_StdPreLN  3500/12000  MLM 4.6103  orth 0.0000  0.105 s/step
+  [TRAJ V0_StdPreLN @4000] val=4.5358 clsAcc=0.9054545454545454 meanAcc=0.94 L6_abs=1.33 iso=18.17 T_L-H=0.002869052404870318 depthR2(cls/mean)=0.960/0.983
+V0_StdPreLN  4000/12000  MLM 4.5262  orth 0.0000  0.102 s/step
+V0_StdPreLN  4500/12000  MLM 4.4873  orth 0.0000  0.095 s/step
+V0_StdPreLN  5000/12000  MLM 4.3461  orth 0.0000  0.090 s/step
+V0_StdPreLN  5500/12000  MLM 4.2668  orth 0.0000  0.085 s/step
+V0_StdPreLN  6000/12000  MLM 4.3280  orth 0.0000  0.082 s/step
+V0_StdPreLN  6500/12000  MLM 4.1755  orth 0.0000  0.078 s/step
+  [TRAJ V0_StdPreLN @7000] val=4.2045 clsAcc=0.9154545454545454 meanAcc=0.9509090909090909 L6_abs=1.08 iso=15.60 T_L-H=0.0004301566042773251 depthR2(cls/mean)=0.948/0.984
+V0_StdPreLN  7000/12000  MLM 4.1467  orth 0.0000  0.078 s/step
+V0_StdPreLN  7500/12000  MLM 4.2560  orth 0.0000  0.076 s/step
+V0_StdPreLN  8000/12000  MLM 4.2282  orth 0.0000  0.074 s/step
+V0_StdPreLN  8500/12000  MLM 4.2182  orth 0.0000  0.072 s/step
+V0_StdPreLN  9000/12000  MLM 4.1898  orth 0.0000  0.070 s/step
+V0_StdPreLN  9500/12000  MLM 4.1232  orth 0.0000  0.068 s/step
+  [TRAJ V0_StdPreLN @10000] val=4.0830 clsAcc=0.9154545454545454 meanAcc=0.9609090909090909 L6_abs=0.88 iso=14.30 T_L-H=-0.0007146053131724176 depthR2(cls/mean)=0.945/0.985
+V0_StdPreLN  10000/12000  MLM 4.1074  orth 0.0000  0.069 s/step
+V0_StdPreLN  10500/12000  MLM 3.9744  orth 0.0000  0.067 s/step
+V0_StdPreLN  11000/12000  MLM 4.0322  orth 0.0000  0.066 s/step
+V0_StdPreLN  11500/12000  MLM 4.1172  orth 0.0000  0.065 s/step
+  [TRAJ V0_StdPreLN @12000] val=4.0526 clsAcc=0.9172727272727272 meanAcc=0.9581818181818181 L6_abs=0.80 iso=13.17 T_L-H=0.0004968335752531931 depthR2(cls/mean)=0.943/0.985
+V0_StdPreLN  12000/12000  MLM 4.1491  orth 0.0000  0.066 s/step
+V0_StdPreLN validation MLM 4.0526
+Training V1_VocabPrior
+  [TRAJ V1_VocabPrior @100] val=9.1265 clsAcc=0.6963636363636364 meanAcc=0.6854545454545454 L6_abs=0.92 iso=6.65 T_L-H=0.0001122262559753517 depthR2(cls/mean)=0.519/0.514
+  [TRAJ V1_VocabPrior @250] val=9.0929 clsAcc=0.6927272727272727 meanAcc=0.7090909090909091 L6_abs=0.46 iso=5.95 T_L-H=-5.367515495415691e-05 depthR2(cls/mean)=0.628/0.640
+  [TRAJ V1_VocabPrior @500] val=8.6399 clsAcc=0.850909090909091 meanAcc=0.8372727272727273 L6_abs=0.57 iso=8.99 T_L-H=-0.00029562811810758744 depthR2(cls/mean)=0.865/0.875
+V1_VocabPrior  500/12000  MLM 8.6620  orth 0.0000  0.197 s/step
+  [TRAJ V1_VocabPrior @1000] val=7.3915 clsAcc=0.8581818181818182 meanAcc=0.8763636363636363 L6_abs=1.22 iso=9.36 T_L-H=-0.008045511515963085 depthR2(cls/mean)=0.940/0.963
+V1_VocabPrior  1000/12000  MLM 7.4605  orth 0.0000  0.138 s/step
+V1_VocabPrior  1500/12000  MLM 6.5321  orth 0.0000  0.106 s/step
+  [TRAJ V1_VocabPrior @2000] val=6.0161 clsAcc=0.8981818181818182 meanAcc=0.9127272727272727 L6_abs=1.58 iso=15.81 T_L-H=-0.0023882902333513837 depthR2(cls/mean)=0.962/0.980
+V1_VocabPrior  2000/12000  MLM 5.9592  orth 0.0000  0.099 s/step
+V1_VocabPrior  2500/12000  MLM 5.6489  orth 0.0000  0.087 s/step
+V1_VocabPrior  3000/12000  MLM 5.2799  orth 0.0000  0.080 s/step
+V1_VocabPrior  3500/12000  MLM 5.1056  orth 0.0000  0.074 s/step
+  [TRAJ V1_VocabPrior @4000] val=4.9429 clsAcc=0.91 meanAcc=0.9281818181818182 L6_abs=1.79 iso=18.90 T_L-H=0.005586548562734493 depthR2(cls/mean)=0.945/0.985
+V1_VocabPrior  4000/12000  MLM 4.9172  orth 0.0000  0.075 s/step
+V1_VocabPrior  4500/12000  MLM 4.8132  orth 0.0000  0.071 s/step
+V1_VocabPrior  5000/12000  MLM 4.6026  orth 0.0000  0.068 s/step
+V1_VocabPrior  5500/12000  MLM 4.4913  orth 0.0000  0.065 s/step
+V1_VocabPrior  6000/12000  MLM 4.5249  orth 0.0000  0.063 s/step
+V1_VocabPrior  6500/12000  MLM 4.3643  orth 0.0000  0.062 s/step
+  [TRAJ V1_VocabPrior @7000] val=4.3651 clsAcc=0.9390909090909091 meanAcc=0.9418181818181818 L6_abs=2.16 iso=14.00 T_L-H=0.012163942299662275 depthR2(cls/mean)=0.958/0.984
+V1_VocabPrior  7000/12000  MLM 4.3130  orth 0.0000  0.063 s/step
+V1_VocabPrior  7500/12000  MLM 4.4107  orth 0.0000  0.061 s/step
+V1_VocabPrior  8000/12000  MLM 4.3692  orth 0.0000  0.060 s/step
+V1_VocabPrior  8500/12000  MLM 4.3671  orth 0.0000  0.059 s/step
+V1_VocabPrior  9000/12000  MLM 4.3314  orth 0.0000  0.058 s/step
+V1_VocabPrior  9500/12000  MLM 4.2587  orth 0.0000  0.057 s/step
+  [TRAJ V1_VocabPrior @10000] val=4.2130 clsAcc=0.9381818181818182 meanAcc=0.9445454545454546 L6_abs=1.97 iso=12.91 T_L-H=-0.012030770737424113 depthR2(cls/mean)=0.955/0.984
+V1_VocabPrior  10000/12000  MLM 4.2321  orth 0.0000  0.058 s/step
+V1_VocabPrior  10500/12000  MLM 4.1137  orth 0.0000  0.057 s/step
+V1_VocabPrior  11000/12000  MLM 4.1572  orth 0.0000  0.057 s/step
+V1_VocabPrior  11500/12000  MLM 4.2380  orth 0.0000  0.056 s/step
+  [TRAJ V1_VocabPrior @12000] val=4.1759 clsAcc=0.9445454545454546 meanAcc=0.9463636363636364 L6_abs=1.94 iso=12.85 T_L-H=-0.012325589514341451 depthR2(cls/mean)=0.956/0.985
+V1_VocabPrior  12000/12000  MLM 4.2712  orth 0.0000  0.057 s/step
+V1_VocabPrior validation MLM 4.1759
+Training V2_LogitDepthBypass
+  [TRAJ V2_LogitDepthBypass @100] val=9.1265 clsAcc=0.7009090909090909 meanAcc=0.6872727272727273 L6_abs=0.92 iso=6.65 T_L-H=0.00011192234736089245 depthR2(cls/mean)=0.512/0.516
+  [TRAJ V2_LogitDepthBypass @250] val=9.0930 clsAcc=0.6936363636363636 meanAcc=0.7081818181818181 L6_abs=0.45 iso=5.83 T_L-H=-5.193796548233184e-05 depthR2(cls/mean)=0.626/0.640
+  [TRAJ V2_LogitDepthBypass @500] val=8.6389 clsAcc=0.8463636363636363 meanAcc=0.8327272727272728 L6_abs=0.56 iso=8.70 T_L-H=-0.0014692338693079292 depthR2(cls/mean)=0.865/0.872
+V2_LogitDepthBypass  500/12000  MLM 8.6616  orth 0.0000  0.199 s/step
+  [TRAJ V2_LogitDepthBypass @1000] val=7.4411 clsAcc=0.8718181818181818 meanAcc=0.8836363636363637 L6_abs=1.40 iso=12.98 T_L-H=-0.0078445848166103 depthR2(cls/mean)=0.923/0.959
+V2_LogitDepthBypass  1000/12000  MLM 7.4801  orth 0.0000  0.140 s/step
+V2_LogitDepthBypass  1500/12000  MLM 6.6142  orth 0.0000  0.108 s/step
+  [TRAJ V2_LogitDepthBypass @2000] val=6.0241 clsAcc=0.8809090909090909 meanAcc=0.9063636363636364 L6_abs=1.44 iso=13.51 T_L-H=-0.0027814829858168535 depthR2(cls/mean)=0.958/0.981
+V2_LogitDepthBypass  2000/12000  MLM 5.9865  orth 0.0000  0.101 s/step
+V2_LogitDepthBypass  2500/12000  MLM 5.6286  orth 0.0000  0.089 s/step
+V2_LogitDepthBypass  3000/12000  MLM 5.2778  orth 0.0000  0.081 s/step
+V2_LogitDepthBypass  3500/12000  MLM 5.1115  orth 0.0000  0.076 s/step
+  [TRAJ V2_LogitDepthBypass @4000] val=4.9409 clsAcc=0.9072727272727272 meanAcc=0.9281818181818182 L6_abs=1.44 iso=11.70 T_L-H=0.007519389000705538 depthR2(cls/mean)=0.945/0.983
+V2_LogitDepthBypass  4000/12000  MLM 4.9177  orth 0.0000  0.077 s/step
+V2_LogitDepthBypass  4500/12000  MLM 4.8052  orth 0.0000  0.073 s/step
+V2_LogitDepthBypass  5000/12000  MLM 4.5833  orth 0.0000  0.070 s/step
+V2_LogitDepthBypass  5500/12000  MLM 4.4705  orth 0.0000  0.067 s/step
+V2_LogitDepthBypass  6000/12000  MLM 4.5149  orth 0.0000  0.065 s/step
+V2_LogitDepthBypass  6500/12000  MLM 4.3506  orth 0.0000  0.063 s/step
+  [TRAJ V2_LogitDepthBypass @7000] val=4.3494 clsAcc=0.9227272727272727 meanAcc=0.9427272727272727 L6_abs=1.51 iso=18.66 T_L-H=0.0007383944904090587 depthR2(cls/mean)=0.917/0.983
+V2_LogitDepthBypass  7000/12000  MLM 4.2952  orth 0.0000  0.065 s/step
+V2_LogitDepthBypass  7500/12000  MLM 4.3883  orth 0.0000  0.063 s/step
+V2_LogitDepthBypass  8000/12000  MLM 4.3498  orth 0.0000  0.062 s/step
+V2_LogitDepthBypass  8500/12000  MLM 4.3507  orth 0.0000  0.061 s/step
+V2_LogitDepthBypass  9000/12000  MLM 4.3176  orth 0.0000  0.060 s/step
+V2_LogitDepthBypass  9500/12000  MLM 4.2428  orth 0.0000  0.059 s/step
+  [TRAJ V2_LogitDepthBypass @10000] val=4.1983 clsAcc=0.9190909090909091 meanAcc=0.9409090909090909 L6_abs=1.37 iso=19.04 T_L-H=0.0034096345262011 depthR2(cls/mean)=0.901/0.984
+V2_LogitDepthBypass  10000/12000  MLM 4.2147  orth 0.0000  0.060 s/step
+V2_LogitDepthBypass  10500/12000  MLM 4.0928  orth 0.0000  0.059 s/step
+V2_LogitDepthBypass  11000/12000  MLM 4.1423  orth 0.0000  0.058 s/step
+V2_LogitDepthBypass  11500/12000  MLM 4.2120  orth 0.0000  0.058 s/step
+  [TRAJ V2_LogitDepthBypass @12000] val=4.1582 clsAcc=0.9272727272727272 meanAcc=0.9445454545454546 L6_abs=1.35 iso=19.21 T_L-H=0.0004583720755666435 depthR2(cls/mean)=0.908/0.983
+V2_LogitDepthBypass  12000/12000  MLM 4.2501  orth 0.0000  0.059 s/step
+V2_LogitDepthBypass validation MLM 4.1582
+Training V3_MidFFNCap
+  [TRAJ V3_MidFFNCap @100] val=9.5372 clsAcc=0.6809090909090909 meanAcc=0.6445454545454545 L6_abs=3.21 iso=4.59 T_L-H=-2.919738433951303e-06 depthR2(cls/mean)=0.524/0.510
+  [TRAJ V3_MidFFNCap @250] val=9.1394 clsAcc=0.6790909090909091 meanAcc=0.6818181818181818 L6_abs=3.19 iso=4.48 T_L-H=5.088112736560788e-05 depthR2(cls/mean)=0.552/0.580
+  [TRAJ V3_MidFFNCap @500] val=9.0090 clsAcc=0.6145454545454545 meanAcc=0.610909090909091 L6_abs=3.63 iso=6.60 T_L-H=-0.001100163226716079 depthR2(cls/mean)=0.592/0.620
+V3_MidFFNCap  500/12000  MLM 9.0139  orth 0.0000  0.241 s/step
+  [TRAJ V3_MidFFNCap @1000] val=7.3766 clsAcc=0.8409090909090909 meanAcc=0.8845454545454545 L6_abs=1.93 iso=9.94 T_L-H=0.0006301778439537015 depthR2(cls/mean)=0.947/0.963
+V3_MidFFNCap  1000/12000  MLM 7.4476  orth 0.0000  0.182 s/step
+V3_MidFFNCap  1500/12000  MLM 6.3024  orth 0.0000  0.149 s/step
+  [TRAJ V3_MidFFNCap @2000] val=5.4681 clsAcc=0.8645454545454545 meanAcc=0.9127272727272727 L6_abs=0.82 iso=3.26 T_L-H=-0.0008267516525553536 depthR2(cls/mean)=0.957/0.980
+V3_MidFFNCap  2000/12000  MLM 5.4194  orth 0.0000  0.143 s/step
+V3_MidFFNCap  2500/12000  MLM 5.0077  orth 0.0000  0.131 s/step
+V3_MidFFNCap  3000/12000  MLM 4.6943  orth 0.0000  0.123 s/step
+V3_MidFFNCap  3500/12000  MLM 4.5747  orth 0.0000  0.117 s/step
+  [TRAJ V3_MidFFNCap @4000] val=4.5190 clsAcc=0.9090909090909091 meanAcc=0.93 L6_abs=1.99 iso=11.51 T_L-H=0.00033851902081176205 depthR2(cls/mean)=0.952/0.984
+V3_MidFFNCap  4000/12000  MLM 4.5008  orth 0.0000  0.118 s/step
+V3_MidFFNCap  4500/12000  MLM 4.4712  orth 0.0000  0.114 s/step
+V3_MidFFNCap  5000/12000  MLM 4.3458  orth 0.0000  0.111 s/step
+V3_MidFFNCap  5500/12000  MLM 4.2767  orth 0.0000  0.109 s/step
+V3_MidFFNCap  6000/12000  MLM 4.3362  orth 0.0000  0.107 s/step
+V3_MidFFNCap  6500/12000  MLM 4.2061  orth 0.0000  0.105 s/step
+  [TRAJ V3_MidFFNCap @7000] val=4.2158 clsAcc=0.9090909090909091 meanAcc=0.95 L6_abs=3.14 iso=21.66 T_L-H=0.004578944084050625 depthR2(cls/mean)=0.939/0.984
+V3_MidFFNCap  7000/12000  MLM 4.1549  orth 0.0000  0.106 s/step
+V3_MidFFNCap  7500/12000  MLM 4.2736  orth 0.0000  0.105 s/step
+V3_MidFFNCap  8000/12000  MLM 4.2415  orth 0.0000  0.103 s/step
+V3_MidFFNCap  8500/12000  MLM 4.2399  orth 0.0000  0.102 s/step
+V3_MidFFNCap  9000/12000  MLM 4.2071  orth 0.0000  0.101 s/step
+V3_MidFFNCap  9500/12000  MLM 4.1348  orth 0.0000  0.100 s/step
+  [TRAJ V3_MidFFNCap @10000] val=4.1000 clsAcc=0.9045454545454545 meanAcc=0.9518181818181818 L6_abs=3.00 iso=18.79 T_L-H=0.011408009236592954 depthR2(cls/mean)=0.908/0.983
+V3_MidFFNCap  10000/12000  MLM 4.1276  orth 0.0000  0.101 s/step
+V3_MidFFNCap  10500/12000  MLM 3.9926  orth 0.0000  0.100 s/step
+V3_MidFFNCap  11000/12000  MLM 4.0520  orth 0.0000  0.100 s/step
+V3_MidFFNCap  11500/12000  MLM 4.1279  orth 0.0000  0.099 s/step
+  [TRAJ V3_MidFFNCap @12000] val=4.0712 clsAcc=0.9081818181818182 meanAcc=0.9545454545454546 L6_abs=3.19 iso=18.80 T_L-H=0.014046587380593526 depthR2(cls/mean)=0.896/0.983
+V3_MidFFNCap  12000/12000  MLM 4.1690  orth 0.0000  0.100 s/step
+V3_MidFFNCap validation MLM 4.0712
+Training V4_BypassPlusCap
+  [TRAJ V4_BypassPlusCap @100] val=9.1290 clsAcc=0.6754545454545454 meanAcc=0.6454545454545455 L6_abs=3.14 iso=4.55 T_L-H=-6.49313423870329e-06 depthR2(cls/mean)=0.501/0.449
+  [TRAJ V4_BypassPlusCap @250] val=9.1012 clsAcc=0.7027272727272728 meanAcc=0.6854545454545454 L6_abs=3.31 iso=4.86 T_L-H=0.00013691632786951106 depthR2(cls/mean)=0.572/0.526
+  [TRAJ V4_BypassPlusCap @500] val=8.6304 clsAcc=0.8336363636363636 meanAcc=0.8445454545454546 L6_abs=1.96 iso=6.92 T_L-H=-0.0035897140730542887 depthR2(cls/mean)=0.878/0.887
+V4_BypassPlusCap  500/12000  MLM 8.6530  orth 0.0000  0.244 s/step
+  [TRAJ V4_BypassPlusCap @1000] val=7.2598 clsAcc=0.8718181818181818 meanAcc=0.8881818181818182 L6_abs=1.35 iso=8.07 T_L-H=0.0016479172925165857 depthR2(cls/mean)=0.924/0.956
+V4_BypassPlusCap  1000/12000  MLM 7.3548  orth 0.0000  0.185 s/step
+V4_BypassPlusCap  1500/12000  MLM 6.5005  orth 0.0000  0.152 s/step
+  [TRAJ V4_BypassPlusCap @2000] val=5.7356 clsAcc=0.8790909090909091 meanAcc=0.91 L6_abs=1.54 iso=7.22 T_L-H=0.0046076074254530605 depthR2(cls/mean)=0.937/0.977
+V4_BypassPlusCap  2000/12000  MLM 5.6950  orth 0.0000  0.145 s/step
+V4_BypassPlusCap  2500/12000  MLM 5.1514  orth 0.0000  0.134 s/step
+V4_BypassPlusCap  3000/12000  MLM 4.7804  orth 0.0000  0.126 s/step
+V4_BypassPlusCap  3500/12000  MLM 4.6293  orth 0.0000  0.120 s/step
+  [TRAJ V4_BypassPlusCap @4000] val=4.5527 clsAcc=0.9209090909090909 meanAcc=0.9327272727272727 L6_abs=2.90 iso=11.17 T_L-H=0.003275006847903981 depthR2(cls/mean)=0.922/0.982
+V4_BypassPlusCap  4000/12000  MLM 4.5437  orth 0.0000  0.121 s/step
+V4_BypassPlusCap  4500/12000  MLM 4.5100  orth 0.0000  0.117 s/step
+V4_BypassPlusCap  5000/12000  MLM 4.3629  orth 0.0000  0.114 s/step
+V4_BypassPlusCap  5500/12000  MLM 4.2914  orth 0.0000  0.111 s/step
+V4_BypassPlusCap  6000/12000  MLM 4.3516  orth 0.0000  0.109 s/step
+V4_BypassPlusCap  6500/12000  MLM 4.2057  orth 0.0000  0.107 s/step
+  [TRAJ V4_BypassPlusCap @7000] val=4.2242 clsAcc=0.9245454545454546 meanAcc=0.9436363636363636 L6_abs=3.42 iso=10.45 T_L-H=0.0009078492080664398 depthR2(cls/mean)=0.937/0.984
+V4_BypassPlusCap  7000/12000  MLM 4.1678  orth 0.0000  0.109 s/step
+V4_BypassPlusCap  7500/12000  MLM 4.2734  orth 0.0000  0.107 s/step
+V4_BypassPlusCap  8000/12000  MLM 4.2482  orth 0.0000  0.106 s/step
+V4_BypassPlusCap  8500/12000  MLM 4.2420  orth 0.0000  0.105 s/step
+V4_BypassPlusCap  9000/12000  MLM 4.2054  orth 0.0000  0.104 s/step
+V4_BypassPlusCap  9500/12000  MLM 4.1480  orth 0.0000  0.103 s/step
+  [TRAJ V4_BypassPlusCap @10000] val=4.1033 clsAcc=0.9454545454545454 meanAcc=0.9509090909090909 L6_abs=3.59 iso=12.09 T_L-H=6.894836925106873e-05 depthR2(cls/mean)=0.940/0.983
+V4_BypassPlusCap  10000/12000  MLM 4.1327  orth 0.0000  0.104 s/step
+V4_BypassPlusCap  10500/12000  MLM 3.9998  orth 0.0000  0.103 s/step
+V4_BypassPlusCap  11000/12000  MLM 4.0562  orth 0.0000  0.102 s/step
+V4_BypassPlusCap  11500/12000  MLM 4.1377  orth 0.0000  0.102 s/step
+  [TRAJ V4_BypassPlusCap @12000] val=4.0734 clsAcc=0.9427272727272727 meanAcc=0.9509090909090909 L6_abs=3.62 iso=12.05 T_L-H=0.00029089804487711704 depthR2(cls/mean)=0.939/0.983
+V4_BypassPlusCap  12000/12000  MLM 4.1669  orth 0.0000  0.102 s/step
+V4_BypassPlusCap validation MLM 4.0734
+Training V5_AnchorFree
+  [TRAJ V5_AnchorFree @100] val=9.1442 clsAcc=0.6 meanAcc=0.6372727272727273 L6_abs=2.16 iso=4.26 T_L-H=-8.074729500940488e-05 depthR2(cls/mean)=0.294/0.299
+  [TRAJ V5_AnchorFree @250] val=9.0410 clsAcc=0.47909090909090907 meanAcc=0.5345454545454545 L6_abs=2.31 iso=2.98 T_L-H=0.00021942678993291622 depthR2(cls/mean)=0.107/0.124
+  [TRAJ V5_AnchorFree @500] val=8.9076 clsAcc=0.6181818181818182 meanAcc=0.6309090909090909 L6_abs=2.54 iso=4.14 T_L-H=0.0006465749127316314 depthR2(cls/mean)=0.176/0.224
+V5_AnchorFree  500/12000  MLM 8.9147  orth 0.0241  0.292 s/step
+  [TRAJ V5_AnchorFree @1000] val=7.8847 clsAcc=0.6245454545454545 meanAcc=0.7009090909090909 L6_abs=2.77 iso=5.01 T_L-H=0.0009826207143659807 depthR2(cls/mean)=0.212/0.293
+V5_AnchorFree  1000/12000  MLM 7.9312  orth 0.0141  0.230 s/step
+V5_AnchorFree  1500/12000  MLM 6.9831  orth 0.0110  0.196 s/step
+  [TRAJ V5_AnchorFree @2000] val=6.3151 clsAcc=0.6072727272727273 meanAcc=0.6981818181818182 L6_abs=2.96 iso=4.98 T_L-H=-0.0002039973891101107 depthR2(cls/mean)=0.212/0.269
+V5_AnchorFree  2000/12000  MLM 6.2815  orth 0.0042  0.189 s/step
+V5_AnchorFree  2500/12000  MLM 5.6764  orth 0.0095  0.177 s/step
+V5_AnchorFree  3000/12000  MLM 5.1648  orth 0.0077  0.169 s/step
+V5_AnchorFree  3500/12000  MLM 4.8988  orth 0.0473  0.163 s/step
+  [TRAJ V5_AnchorFree @4000] val=4.7371 clsAcc=0.52 meanAcc=0.6827272727272727 L6_abs=2.70 iso=4.36 T_L-H=0.0010259188566194325 depthR2(cls/mean)=0.206/0.184
+V5_AnchorFree  4000/12000  MLM 4.7277  orth 0.0087  0.164 s/step
+V5_AnchorFree  4500/12000  MLM 4.6593  orth 0.0242  0.160 s/step
+V5_AnchorFree  5000/12000  MLM 4.4794  orth 0.0662  0.157 s/step
+V5_AnchorFree  5500/12000  MLM 4.3849  orth 0.0075  0.154 s/step
+V5_AnchorFree  6000/12000  MLM 4.4489  orth 0.0101  0.152 s/step
+V5_AnchorFree  6500/12000  MLM 4.2898  orth 0.0115  0.150 s/step
+  [TRAJ V5_AnchorFree @7000] val=4.2980 clsAcc=0.44727272727272727 meanAcc=0.5990909090909091 L6_abs=2.79 iso=4.18 T_L-H=0.0012383664045949884 depthR2(cls/mean)=0.095/0.175
+V5_AnchorFree  7000/12000  MLM 4.2425  orth 0.0018  0.151 s/step
+V5_AnchorFree  7500/12000  MLM 4.3453  orth 0.0279  0.150 s/step
+V5_AnchorFree  8000/12000  MLM 4.3199  orth 0.0118  0.149 s/step
+V5_AnchorFree  8500/12000  MLM 4.2990  orth 0.0062  0.147 s/step
+V5_AnchorFree  9000/12000  MLM 4.2735  orth 0.5062  0.146 s/step
+V5_AnchorFree  9500/12000  MLM 4.1965  orth 0.0063  0.145 s/step
+  [TRAJ V5_AnchorFree @10000] val=4.1578 clsAcc=0.5327272727272727 meanAcc=0.6336363636363637 L6_abs=2.98 iso=4.35 T_L-H=-0.0005785012153810437 depthR2(cls/mean)=0.125/0.126
+V5_AnchorFree  10000/12000  MLM 4.1790  orth 0.0165  0.146 s/step
+V5_AnchorFree  10500/12000  MLM 4.0499  orth 0.0069  0.146 s/step
+V5_AnchorFree  11000/12000  MLM 4.0912  orth 0.0050  0.145 s/step
+V5_AnchorFree  11500/12000  MLM 4.1843  orth 0.0100  0.144 s/step
+  [TRAJ V5_AnchorFree @12000] val=4.1226 clsAcc=0.43727272727272726 meanAcc=0.5536363636363636 L6_abs=2.85 iso=4.35 T_L-H=-0.0003695985778746347 depthR2(cls/mean)=0.048/0.043
+V5_AnchorFree  12000/12000  MLM 4.2213  orth 0.0059  0.145 s/step
+V5_AnchorFree validation MLM 4.1226
+
+NVFP4 rotation off (full results in JSON and CSV)
+            variant readout  val_loss_mlm  val_loss_zero_depth  bf16_acc  bf16_cd8_nk_auc  depth_r2_raw  l6_top1_abs  coh_ratio  ols_survivors  loso_survivors
+        V0_StdPreLN     cls        4.0526                  NaN    0.9436           0.9052        0.9557       0.7956     0.1781              6               5
+        V0_StdPreLN    mean        4.0526                  NaN    0.9569           0.9365        0.9887       0.9197     0.4618              3               2
+      V1_VocabPrior     cls        4.1759                  NaN    0.9542           0.9357        0.9663       1.9367     0.3445              7               7
+      V1_VocabPrior    mean        4.1759                  NaN    0.9528           0.9259        0.9886       2.8338     0.5132              4               4
+V2_LogitDepthBypass     cls        4.1582               4.1822    0.9363           0.8646        0.9306       1.3538     0.0981              5               5
+V2_LogitDepthBypass    mean        4.1582               4.1822    0.9511           0.9310        0.9876       1.5448     0.4834              4               4
+       V3_MidFFNCap     cls        4.0712                  NaN    0.9230           0.8242        0.9253       3.1905     0.1409              3               3
+       V3_MidFFNCap    mean        4.0712                  NaN    0.9535           0.9345        0.9880       3.4915     0.4782              4               2
+   V4_BypassPlusCap     cls        4.0734               4.0983    0.9407           0.8956        0.9543       3.6186     0.2345              1               1
+   V4_BypassPlusCap    mean        4.0734               4.0983    0.9514           0.9306        0.9872       3.1897     0.4433              6               5
+      V5_AnchorFree     cls        4.1226               4.1515    0.6918           0.5400        0.1969       2.8534     0.5342              0               0
+      V5_AnchorFree    mean        4.1226               4.1515    0.7882           0.5467        0.1219       2.8675     0.5883              0               0
