@@ -1,0 +1,173 @@
+{
+  "n_sampled_nuclei": 17196,
+  "subtype_profile": {
+    "ATI": {
+      "n": 3340,
+      "l16_2969_mean": 0.0007476509688143244,
+      "l16_2969_sd": 0.0073596099008475776,
+      "l16_2969_pos_frac": 0.016167664670658683,
+      "l17_1785_mean": 6.045340568862276
+    },
+    "ATII": {
+      "n": 3473,
+      "l16_2969_mean": 0.0018124705324796308,
+      "l16_2969_sd": 0.011448059179743165,
+      "l16_2969_pos_frac": 0.042902389864670314,
+      "l17_1785_mean": 5.936825151166139
+    },
+    "AberrantBasaloid": {
+      "n": 1905,
+      "l16_2969_mean": 0.003510268904718514,
+      "l16_2969_sd": 0.014825979152185273,
+      "l16_2969_pos_frac": 0.08031496062992126,
+      "l17_1785_mean": 6.206446850393701
+    },
+    "AlvIntermediate": {
+      "n": 1868,
+      "l16_2969_mean": 0.005718416013860601,
+      "l16_2969_sd": 0.01989762411526995,
+      "l16_2969_pos_frac": 0.12633832976445397,
+      "l17_1785_mean": 6.194308752676659
+    },
+    "Basal": {
+      "n": 2335,
+      "l16_2969_mean": 6.827572938972163e-05,
+      "l16_2969_sd": 0.0017924533831297888,
+      "l16_2969_pos_frac": 0.002569593147751606,
+      "l17_1785_mean": 5.937593683083512
+    },
+    "Secretory": {
+      "n": 2508,
+      "l16_2969_mean": 0.0003421789531312301,
+      "l16_2969_sd": 0.004891120685367178,
+      "l16_2969_pos_frac": 0.008771929824561403,
+      "l17_1785_mean": 5.9460227272727275
+    },
+    "SecretorySFTPB": {
+      "n": 1767,
+      "l16_2969_mean": 0.00017529904808644595,
+      "l16_2969_sd": 0.0024642894048786516,
+      "l16_2969_pos_frac": 0.006791171477079796,
+      "l17_1785_mean": 5.973082908885116
+    }
+  },
+  "airway_vs_alveolar_l16_2969": {
+    "airway_mean": 0.00020081120431874054,
+    "alveolar_mean": 0.0012904541898050201,
+    "mwu_p": 5.263629432541539e-25
+  },
+  "within_patient_damage_tracking_l16_2969": {
+    "All_Epithelial": {
+      "eligible_patients": 8,
+      "eligible_cores": 23,
+      "fixed_direction_concordance": 0.49999999999999994,
+      "exact_one_sided_patient_permutation_p": 0.5656775120027435,
+      "exact_permutations": 559872,
+      "extreme_pairs_positive": 3,
+      "extreme_patients": 8,
+      "extreme_binomial_95ci": [
+        0.08523341413725358,
+        0.7551367836334484
+      ],
+      "lopo_direction_accuracy": 0.49999999999999994,
+      "lopo_relative_mse_reduction_vs_zero": -0.05580201554638742,
+      "lopo_relative_mse_reduction_vs_depth_only": 0.06524830850018559
+    },
+    "Airway_Sec_Basal": {
+      "eligible_patients": 8,
+      "eligible_cores": 23,
+      "fixed_direction_concordance": 0.4375,
+      "exact_one_sided_patient_permutation_p": 0.7645747599451304,
+      "exact_permutations": 559872,
+      "extreme_pairs_positive": 2,
+      "extreme_patients": 5,
+      "extreme_binomial_95ci": [
+        0.052744950526316926,
+        0.853367200365327
+      ],
+      "lopo_direction_accuracy": 0.5625,
+      "lopo_relative_mse_reduction_vs_zero": 0.007720919646654667,
+      "lopo_relative_mse_reduction_vs_depth_only": -0.05068534354239951
+    },
+    "Secretory_all": {
+      "eligible_patients": 8,
+      "eligible_cores": 22,
+      "fixed_direction_concordance": 0.4375,
+      "exact_one_sided_patient_permutation_p": 0.7645747599451304,
+      "exact_permutations": 186624,
+      "extreme_pairs_positive": 2,
+      "extreme_patients": 5,
+      "extreme_binomial_95ci": [
+        0.052744950526316926,
+        0.853367200365327
+      ],
+      "lopo_direction_accuracy": 0.5625,
+      "lopo_relative_mse_reduction_vs_zero": 0.2720410468520551,
+      "lopo_relative_mse_reduction_vs_depth_only": 0.19853300880779778
+    },
+    "Secretory": {
+      "eligible_patients": 8,
+      "eligible_cores": 22,
+      "fixed_direction_concordance": 0.5208333333333334,
+      "exact_one_sided_patient_permutation_p": 0.5,
+      "exact_permutations": 186624,
+      "extreme_pairs_positive": 3,
+      "extreme_patients": 5,
+      "extreme_binomial_95ci": [
+        0.14663279963467318,
+        0.9472550494736831
+      ],
+      "lopo_direction_accuracy": 0.47916666666666663,
+      "lopo_relative_mse_reduction_vs_zero": 0.17907775633858358,
+      "lopo_relative_mse_reduction_vs_depth_only": -0.007272983826707602
+    },
+    "Basal": {
+      "eligible_patients": 8,
+      "eligible_cores": 22,
+      "fixed_direction_concordance": 0.6458333333333334,
+      "exact_one_sided_patient_permutation_p": 0.07407407407407407,
+      "exact_permutations": 186624,
+      "extreme_pairs_positive": 3,
+      "extreme_patients": 3,
+      "extreme_binomial_95ci": [
+        0.2924017738212867,
+        1.0
+      ],
+      "lopo_direction_accuracy": 0.6458333333333334,
+      "lopo_relative_mse_reduction_vs_zero": -0.1672698051824011,
+      "lopo_relative_mse_reduction_vs_depth_only": 0.21199679014433992
+    },
+    "AberrantBasaloid": {
+      "eligible_patients": 8,
+      "eligible_cores": 23,
+      "fixed_direction_concordance": 0.6041666666666666,
+      "exact_one_sided_patient_permutation_p": 0.2501929012345679,
+      "exact_permutations": 559872,
+      "extreme_pairs_positive": 5,
+      "extreme_patients": 7,
+      "extreme_binomial_95ci": [
+        0.29042086373734277,
+        0.9633074338239145
+      ],
+      "lopo_direction_accuracy": 0.6041666666666666,
+      "lopo_relative_mse_reduction_vs_zero": 0.18093261309568764,
+      "lopo_relative_mse_reduction_vs_depth_only": 0.2716171355471573
+    },
+    "ATII": {
+      "eligible_patients": 8,
+      "eligible_cores": 23,
+      "fixed_direction_concordance": 0.5208333333333333,
+      "exact_one_sided_patient_permutation_p": 0.5,
+      "exact_permutations": 559872,
+      "extreme_pairs_positive": 4,
+      "extreme_patients": 8,
+      "extreme_binomial_95ci": [
+        0.15701277048705797,
+        0.842987229512942
+      ],
+      "lopo_direction_accuracy": 0.5625,
+      "lopo_relative_mse_reduction_vs_zero": -0.21747806208144915,
+      "lopo_relative_mse_reduction_vs_depth_only": 0.12354461464871114
+    }
+  }
+}
